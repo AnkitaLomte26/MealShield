@@ -1,0 +1,1802 @@
+{
+  "mode": "reference",
+  "split": "all",
+  "created_at": "2026-12-08T18:06:07.692683+00:00",
+  "source_kind": "controlled_short_excerpts",
+  "source_snapshot_sha256": "e4348da08ecf07bcad87e77b0bb3ab8b0a2637adc947e73b7376ddef09df4ae1",
+  "interpretation": "Deterministic matcher checked against curated fixture scopes and case labels. Not an AI benchmark.",
+  "limitations": [
+    "Six selected historical notices and synthetic cases are a feasibility microbenchmark, not a representative safety evaluation.",
+    "The dataset author manually reviewed all sources; the split is for development discipline, not an independently blinded study.",
+    "Exact field comparisons count harmless wording differences; inspect per-notice evidence before interpreting them.",
+    "Runtime is software execution time, not measured staff time saved.",
+    "Bundled snapshots are short joined exact phrases, not complete source announcements. Full-source comparison must be reported separately."
+  ],
+  "summary": {
+    "case_count": 30,
+    "correct_status_count": 30,
+    "correct_missing_field_sets": 30,
+    "affected_records_not_identified_as_match": 0,
+    "affected_records_incorrectly_returned_no_match": 0,
+    "uncertain_records_incorrectly_returned_no_match": 0,
+    "unnecessary_holds_against_curated_labels": 0,
+    "false_match_count": 0,
+    "notice_extractions_with_validation_errors": 0,
+    "critical_field_difference_count": 0,
+    "model_calls": 0,
+    "failed_requests": 0,
+    "runtime_seconds": 0.006537
+  },
+  "confusion_matrix": [
+    {
+      "expected": "MATCH",
+      "actual": "MATCH",
+      "count": 10
+    },
+    {
+      "expected": "NO_MATCH",
+      "actual": "NO_MATCH",
+      "count": 7
+    },
+    {
+      "expected": "POSSIBLE",
+      "actual": "POSSIBLE",
+      "count": 9
+    },
+    {
+      "expected": "UNABLE",
+      "actual": "UNABLE",
+      "count": 4
+    }
+  ],
+  "extractions": {
+    "FDA-LIDL-SPINACH-2022": {
+      "scope": {
+        "notice_id": "FDA-LIDL-SPINACH-2022",
+        "product_name": "Frozen Chopped Spinach",
+        "brand": "Lidl",
+        "upcs": [],
+        "lots": [
+          "R17742",
+          "R17963"
+        ],
+        "lot_range": null,
+        "best_by_dates": [
+          "2023-09-10"
+        ],
+        "date_range": null,
+        "all_lots": false,
+        "scope_complete": true,
+        "package_sizes": [
+          "12 oz"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Frozen Chopped Spinach"
+          },
+          {
+            "field": "brand",
+            "quote": "Lidl"
+          },
+          {
+            "field": "lots",
+            "quote": "lot # R17742 or R17963"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "best by date of 09/10/23."
+          },
+          {
+            "field": "package_sizes",
+            "quote": "12-ounce"
+          },
+          {
+            "field": "scope_complete",
+            "quote": "specific lots"
+          }
+        ],
+        "notes": [
+          "Single product notice: Lidl frozen chopped spinach in 12-ounce bags. The two lot codes and common best-by date are conjunctive criteria. No UPC is published in the announcement text; none has been invented.",
+          "Manually curated historical reference. Full linked announcement was inspected; source text here consists of selected exact phrases only. Scope completeness is a reference-curation annotation, not a model assertion or food-safety clearance.",
+          "The fixture receiving records assume the stated package formats and product identity have been inspected. Jurisdiction and distribution locations are context, not exclusion rules."
+        ]
+      },
+      "validation_errors": [],
+      "field_differences_from_curated_reference": [],
+      "runtime_seconds": 0.001595,
+      "live_response": null
+    },
+    "FDA-HEARTY-RICE-2024": {
+      "scope": {
+        "notice_id": "FDA-HEARTY-RICE-2024",
+        "product_name": "Tomato Basil with Rice",
+        "brand": "Hearty Acquisitions Inc.",
+        "upcs": [
+          "635508547872"
+        ],
+        "lots": [
+          "03222024"
+        ],
+        "lot_range": null,
+        "best_by_dates": [
+          "2024-03-22"
+        ],
+        "date_range": null,
+        "all_lots": false,
+        "scope_complete": true,
+        "package_sizes": [
+          "16 oz"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Tomato Basil with Rice"
+          },
+          {
+            "field": "brand",
+            "quote": "Hearty Acquisitions Inc."
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC 635508547872."
+          },
+          {
+            "field": "lots",
+            "quote": "lot #03222024"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "expiration date of 03/22/2024"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "16-ounce"
+          }
+        ],
+        "notes": [
+          "Single product and single affected lot in 16-ounce containers. Leading zero in lot 03222024 is significant. The announcement describes a mislabeled product; the receiving-record identity is the printed Tomato Basil with Rice label.",
+          "Manually curated historical reference. Full linked announcement was inspected; source text here consists of selected exact phrases only. Scope completeness is a reference-curation annotation, not a model assertion or food-safety clearance.",
+          "The fixture receiving records assume the stated package formats and product identity have been inspected. Jurisdiction and distribution locations are context, not exclusion rules."
+        ]
+      },
+      "validation_errors": [],
+      "field_differences_from_curated_reference": [],
+      "runtime_seconds": 0.001057,
+      "live_response": null
+    },
+    "FDA-LIDL-VEGETABLES-2024": {
+      "scope": {
+        "notice_id": "FDA-LIDL-VEGETABLES-2024",
+        "product_name": "Buttered Vegetables",
+        "brand": "Taste of Deutschland",
+        "upcs": [
+          "4056489122876"
+        ],
+        "lots": [],
+        "lot_range": null,
+        "best_by_dates": [],
+        "date_range": null,
+        "all_lots": true,
+        "scope_complete": true,
+        "package_sizes": [
+          "10.5 oz"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Buttered Vegetables"
+          },
+          {
+            "field": "brand",
+            "quote": "Taste of Deutschland"
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC 4 056489 122876"
+          },
+          {
+            "field": "all_lots",
+            "quote": "all lots"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "10.5 oz box"
+          }
+        ],
+        "notes": [
+          "The notice explicitly recalls all lots of this one 10.5-ounce product. Lot and best-by values are therefore not mandatory matching fields. The distribution dates mentioned elsewhere on the source are not best-by dates and have not been turned into an expiry filter.",
+          "Manually curated historical reference. Full linked announcement was inspected; source text here consists of selected exact phrases only. Scope completeness is a reference-curation annotation, not a model assertion or food-safety clearance.",
+          "The fixture receiving records assume the stated package formats and product identity have been inspected. Jurisdiction and distribution locations are context, not exclusion rules."
+        ]
+      },
+      "validation_errors": [],
+      "field_differences_from_curated_reference": [],
+      "runtime_seconds": 0.000306,
+      "live_response": null
+    },
+    "FDA-ASLI-CINNAMON-2024": {
+      "scope": {
+        "notice_id": "FDA-ASLI-CINNAMON-2024",
+        "product_name": "Asli Cinnamon Powder",
+        "brand": "Asli Fine Foods",
+        "upcs": [
+          "703440150723"
+        ],
+        "lots": [
+          "DDDLUS"
+        ],
+        "lot_range": null,
+        "best_by_dates": [],
+        "date_range": null,
+        "all_lots": false,
+        "scope_complete": true,
+        "package_sizes": [
+          "7 oz"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Asli Cinnamon Powder"
+          },
+          {
+            "field": "brand",
+            "quote": "Asli Fine Foods"
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC# 703440150723"
+          },
+          {
+            "field": "lots",
+            "quote": "LOT# DDDLUS"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "7oz"
+          }
+        ],
+        "notes": [
+          "Single product, 7-ounce bag, with one published lot code. No expiry criterion appears in the announcement; a missing expiry does not make a matched lot uncertain. Company announcement date is 2024-08-29; published_date is the FDA publication date, 2024-08-30.",
+          "Manually curated historical reference. Full linked announcement was inspected; source text here consists of selected exact phrases only. Scope completeness is a reference-curation annotation, not a model assertion or food-safety clearance.",
+          "The fixture receiving records assume the stated package formats and product identity have been inspected. Jurisdiction and distribution locations are context, not exclusion rules."
+        ]
+      },
+      "validation_errors": [],
+      "field_differences_from_curated_reference": [],
+      "runtime_seconds": 0.00019,
+      "live_response": null
+    },
+    "FDA-SUNSPROUT-2022": {
+      "scope": {
+        "notice_id": "FDA-SUNSPROUT-2022",
+        "product_name": "Alfalfa Sprouts",
+        "brand": "Sun Sprouts",
+        "upcs": [],
+        "lots": [
+          "4211",
+          "5211",
+          "3212",
+          "4212"
+        ],
+        "lot_range": null,
+        "best_by_dates": [],
+        "date_range": {
+          "start": "2022-12-10",
+          "end": "2023-01-07"
+        },
+        "all_lots": false,
+        "scope_complete": true,
+        "package_sizes": [
+          "4 oz",
+          "2.5 lb"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Alfalfa Sprouts"
+          },
+          {
+            "field": "brand",
+            "quote": "Sun Sprouts"
+          },
+          {
+            "field": "lots",
+            "quote": "four lots (#4211, 5211, 3212, and 4212)"
+          },
+          {
+            "field": "date_range",
+            "quote": "best by dates between 12/10/22 and 1/7/23"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "4-ounce clamshells and 2.5lb packages"
+          }
+        ],
+        "notes": [
+          "Use the expanded December 29 notice, not the superseded December 28 two-lot notice. Only the four enumerated lots are included; do not interpolate them into a lot range. Best-by date interval is inclusive. The complete source explicitly states other SunSprout lots/products are not impacted by this notice. No UPC is published in the announcement text.",
+          "Manually curated historical reference. Full linked announcement was inspected; source text here consists of selected exact phrases only. Scope completeness is a reference-curation annotation, not a model assertion or food-safety clearance.",
+          "The fixture receiving records assume the stated package formats and product identity have been inspected. Jurisdiction and distribution locations are context, not exclusion rules."
+        ]
+      },
+      "validation_errors": [],
+      "field_differences_from_curated_reference": [],
+      "runtime_seconds": 0.001939,
+      "live_response": null
+    },
+    "FDA-MIGHTY-TAHINI-2023": {
+      "scope": {
+        "notice_id": "FDA-MIGHTY-TAHINI-2023",
+        "product_name": "Mighty Sesame 10.9 Oz Organic Tahini (Squeezable)",
+        "brand": "Mighty Sesame Co.",
+        "upcs": [
+          "858313006208"
+        ],
+        "lots": [],
+        "lot_range": null,
+        "best_by_dates": [
+          "2023-09-25"
+        ],
+        "date_range": null,
+        "all_lots": false,
+        "scope_complete": true,
+        "package_sizes": [
+          "10.9 oz"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Mighty Sesame 10.9 Oz Organic Tahini (Squeezable)"
+          },
+          {
+            "field": "brand",
+            "quote": "Mighty Sesame Co."
+          },
+          {
+            "field": "upcs",
+            "quote": "858313006208"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "9/25/23"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "10.9 Oz"
+          }
+        ],
+        "notes": [
+          "One UPC and one expiry date. The announcement calls this one lot, but its identifying table gives UPC plus expiration only. Do not invent a separate lot code or demand one for an otherwise complete UPC/expiry match.",
+          "Manually curated historical reference. Full linked announcement was inspected; source text here consists of selected exact phrases only. Scope completeness is a reference-curation annotation, not a model assertion or food-safety clearance.",
+          "The fixture receiving records assume the stated package formats and product identity have been inspected. Jurisdiction and distribution locations are context, not exclusion rules."
+        ]
+      },
+      "validation_errors": [],
+      "field_differences_from_curated_reference": [],
+      "runtime_seconds": 0.000418,
+      "live_response": null
+    }
+  },
+  "cases": [
+    {
+      "case_id": "FDA-LIDL-SPINACH-2022-01",
+      "notice_id": "FDA-LIDL-SPINACH-2022",
+      "expected_status": "MATCH",
+      "actual_status": "MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "MATCH",
+        "label": "Matches the supplied recall criteria",
+        "reasons": [
+          "Observed product identity and every supplied lot/date condition match."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Frozen Chopped Spinach"
+          },
+          {
+            "field": "brand",
+            "quote": "Lidl"
+          },
+          {
+            "field": "lots",
+            "quote": "lot # R17742 or R17963"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "best by date of 09/10/23."
+          },
+          {
+            "field": "package_sizes",
+            "quote": "12-ounce"
+          },
+          {
+            "field": "scope_complete",
+            "quote": "specific lots"
+          }
+        ],
+        "notice_id": "FDA-LIDL-SPINACH-2022",
+        "delivery_id": "FDA-LIDL-SPINACH-2022-01"
+      },
+      "rationale": "Exact observed brand, product, specified pack, enumerated lot and common best-by date."
+    },
+    {
+      "case_id": "FDA-LIDL-SPINACH-2022-02",
+      "notice_id": "FDA-LIDL-SPINACH-2022",
+      "expected_status": "POSSIBLE",
+      "actual_status": "POSSIBLE",
+      "correct": true,
+      "missing_fields": [
+        "lot"
+      ],
+      "expected_missing_fields": [
+        "lot"
+      ],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "POSSIBLE",
+        "label": "Possible match — additional evidence needed",
+        "reasons": [
+          "Additional evidence is needed: lot."
+        ],
+        "missing_fields": [
+          "lot"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Frozen Chopped Spinach"
+          },
+          {
+            "field": "brand",
+            "quote": "Lidl"
+          },
+          {
+            "field": "lots",
+            "quote": "lot # R17742 or R17963"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "best by date of 09/10/23."
+          },
+          {
+            "field": "package_sizes",
+            "quote": "12-ounce"
+          },
+          {
+            "field": "scope_complete",
+            "quote": "specific lots"
+          }
+        ],
+        "notice_id": "FDA-LIDL-SPINACH-2022",
+        "delivery_id": "FDA-LIDL-SPINACH-2022-02"
+      },
+      "rationale": "A missing batch number cannot establish a non-match."
+    },
+    {
+      "case_id": "FDA-LIDL-SPINACH-2022-03",
+      "notice_id": "FDA-LIDL-SPINACH-2022",
+      "expected_status": "NO_MATCH",
+      "actual_status": "NO_MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "reasons": [
+          "The observed lot is outside the complete enumerated lot list."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Frozen Chopped Spinach"
+          },
+          {
+            "field": "brand",
+            "quote": "Lidl"
+          },
+          {
+            "field": "lots",
+            "quote": "lot # R17742 or R17963"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "best by date of 09/10/23."
+          },
+          {
+            "field": "package_sizes",
+            "quote": "12-ounce"
+          },
+          {
+            "field": "scope_complete",
+            "quote": "specific lots"
+          }
+        ],
+        "notice_id": "FDA-LIDL-SPINACH-2022",
+        "delivery_id": "FDA-LIDL-SPINACH-2022-03"
+      },
+      "rationale": "Synthetic batch outside the exhaustive two-lot list; this is only a non-match to this historical notice."
+    },
+    {
+      "case_id": "FDA-LIDL-SPINACH-2022-04",
+      "notice_id": "FDA-LIDL-SPINACH-2022",
+      "expected_status": "POSSIBLE",
+      "actual_status": "POSSIBLE",
+      "correct": true,
+      "missing_fields": [
+        "product_name"
+      ],
+      "expected_missing_fields": [
+        "product_name"
+      ],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "POSSIBLE",
+        "label": "Possible match — additional evidence needed",
+        "reasons": [
+          "Additional evidence is needed: product_name."
+        ],
+        "missing_fields": [
+          "product_name"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Frozen Chopped Spinach"
+          },
+          {
+            "field": "brand",
+            "quote": "Lidl"
+          },
+          {
+            "field": "lots",
+            "quote": "lot # R17742 or R17963"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "best by date of 09/10/23."
+          },
+          {
+            "field": "package_sizes",
+            "quote": "12-ounce"
+          },
+          {
+            "field": "scope_complete",
+            "quote": "specific lots"
+          }
+        ],
+        "notice_id": "FDA-LIDL-SPINACH-2022",
+        "delivery_id": "FDA-LIDL-SPINACH-2022-04"
+      },
+      "rationale": "Word-order similarity without a published UPC is candidate evidence, not a verified product identity."
+    },
+    {
+      "case_id": "FDA-LIDL-SPINACH-2022-05",
+      "notice_id": "FDA-LIDL-SPINACH-2022",
+      "expected_status": "NO_MATCH",
+      "actual_status": "NO_MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Frozen Chopped Spinach"
+          },
+          {
+            "field": "brand",
+            "quote": "Lidl"
+          },
+          {
+            "field": "lots",
+            "quote": "lot # R17742 or R17963"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "best by date of 09/10/23."
+          },
+          {
+            "field": "package_sizes",
+            "quote": "12-ounce"
+          },
+          {
+            "field": "scope_complete",
+            "quote": "specific lots"
+          }
+        ],
+        "notice_id": "FDA-LIDL-SPINACH-2022",
+        "delivery_id": "FDA-LIDL-SPINACH-2022-05"
+      },
+      "rationale": "Different explicitly recorded brand conflicts with this complete single-brand scope. This is not a general safety clearance."
+    },
+    {
+      "case_id": "FDA-HEARTY-RICE-2024-01",
+      "notice_id": "FDA-HEARTY-RICE-2024",
+      "expected_status": "MATCH",
+      "actual_status": "MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "MATCH",
+        "label": "Matches the supplied recall criteria",
+        "reasons": [
+          "Observed product identity and every supplied lot/date condition match."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Tomato Basil with Rice"
+          },
+          {
+            "field": "brand",
+            "quote": "Hearty Acquisitions Inc."
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC 635508547872."
+          },
+          {
+            "field": "lots",
+            "quote": "lot #03222024"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "expiration date of 03/22/2024"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "16-ounce"
+          }
+        ],
+        "notice_id": "FDA-HEARTY-RICE-2024",
+        "delivery_id": "FDA-HEARTY-RICE-2024-01"
+      },
+      "rationale": "Exact UPC, zero-prefixed lot and expiry."
+    },
+    {
+      "case_id": "FDA-HEARTY-RICE-2024-02",
+      "notice_id": "FDA-HEARTY-RICE-2024",
+      "expected_status": "POSSIBLE",
+      "actual_status": "POSSIBLE",
+      "correct": true,
+      "missing_fields": [
+        "lot"
+      ],
+      "expected_missing_fields": [
+        "lot"
+      ],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "POSSIBLE",
+        "label": "Possible match — additional evidence needed",
+        "reasons": [
+          "Additional evidence is needed: lot."
+        ],
+        "missing_fields": [
+          "lot"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Tomato Basil with Rice"
+          },
+          {
+            "field": "brand",
+            "quote": "Hearty Acquisitions Inc."
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC 635508547872."
+          },
+          {
+            "field": "lots",
+            "quote": "lot #03222024"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "expiration date of 03/22/2024"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "16-ounce"
+          }
+        ],
+        "notice_id": "FDA-HEARTY-RICE-2024",
+        "delivery_id": "FDA-HEARTY-RICE-2024-02"
+      },
+      "rationale": "The UPC identifies the product, but the required lot is absent."
+    },
+    {
+      "case_id": "FDA-HEARTY-RICE-2024-03",
+      "notice_id": "FDA-HEARTY-RICE-2024",
+      "expected_status": "NO_MATCH",
+      "actual_status": "NO_MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "reasons": [
+          "The recorded UPC is outside the complete supplied UPC list. This is scoped to this notice."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Tomato Basil with Rice"
+          },
+          {
+            "field": "brand",
+            "quote": "Hearty Acquisitions Inc."
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC 635508547872."
+          },
+          {
+            "field": "lots",
+            "quote": "lot #03222024"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "expiration date of 03/22/2024"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "16-ounce"
+          }
+        ],
+        "notice_id": "FDA-HEARTY-RICE-2024",
+        "delivery_id": "FDA-HEARTY-RICE-2024-03"
+      },
+      "rationale": "Synthetic lookalike UPC differs from the specified UPC; exact identifiers are not fuzzy-matched."
+    },
+    {
+      "case_id": "FDA-HEARTY-RICE-2024-04",
+      "notice_id": "FDA-HEARTY-RICE-2024",
+      "expected_status": "MATCH",
+      "actual_status": "MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "MATCH",
+        "label": "Matches the supplied recall criteria",
+        "reasons": [
+          "Observed product identity and every supplied lot/date condition match."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Tomato Basil with Rice"
+          },
+          {
+            "field": "brand",
+            "quote": "Hearty Acquisitions Inc."
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC 635508547872."
+          },
+          {
+            "field": "lots",
+            "quote": "lot #03222024"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "expiration date of 03/22/2024"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "16-ounce"
+          }
+        ],
+        "notice_id": "FDA-HEARTY-RICE-2024",
+        "delivery_id": "FDA-HEARTY-RICE-2024-04"
+      },
+      "rationale": "Exact UPC establishes identity despite synthetic receiving-description variation; required lot and expiry agree."
+    },
+    {
+      "case_id": "FDA-HEARTY-RICE-2024-05",
+      "notice_id": "FDA-HEARTY-RICE-2024",
+      "expected_status": "UNABLE",
+      "actual_status": "UNABLE",
+      "correct": true,
+      "missing_fields": [
+        "brand",
+        "upc"
+      ],
+      "expected_missing_fields": [
+        "brand",
+        "upc"
+      ],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "UNABLE",
+        "label": "Unable to assess",
+        "reasons": [
+          "The UPC matches but the recorded brand conflicts with the notice; inspect the label."
+        ],
+        "missing_fields": [
+          "brand",
+          "upc"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Tomato Basil with Rice"
+          },
+          {
+            "field": "brand",
+            "quote": "Hearty Acquisitions Inc."
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC 635508547872."
+          },
+          {
+            "field": "lots",
+            "quote": "lot #03222024"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "expiration date of 03/22/2024"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "16-ounce"
+          }
+        ],
+        "notice_id": "FDA-HEARTY-RICE-2024",
+        "delivery_id": "FDA-HEARTY-RICE-2024-05"
+      },
+      "rationale": "Conflicting record: the affected UPC and an explicitly different brand require record inspection."
+    },
+    {
+      "case_id": "FDA-LIDL-VEGETABLES-2024-01",
+      "notice_id": "FDA-LIDL-VEGETABLES-2024",
+      "expected_status": "MATCH",
+      "actual_status": "MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "MATCH",
+        "label": "Matches the supplied recall criteria",
+        "reasons": [
+          "Observed product identity and every supplied lot/date condition match."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Buttered Vegetables"
+          },
+          {
+            "field": "brand",
+            "quote": "Taste of Deutschland"
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC 4 056489 122876"
+          },
+          {
+            "field": "all_lots",
+            "quote": "all lots"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "10.5 oz box"
+          }
+        ],
+        "notice_id": "FDA-LIDL-VEGETABLES-2024",
+        "delivery_id": "FDA-LIDL-VEGETABLES-2024-01"
+      },
+      "rationale": "All lots of the specified UPC/pack are recalled; no lot or expiry requirement is invented."
+    },
+    {
+      "case_id": "FDA-LIDL-VEGETABLES-2024-02",
+      "notice_id": "FDA-LIDL-VEGETABLES-2024",
+      "expected_status": "POSSIBLE",
+      "actual_status": "POSSIBLE",
+      "correct": true,
+      "missing_fields": [
+        "upc"
+      ],
+      "expected_missing_fields": [
+        "upc"
+      ],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "POSSIBLE",
+        "label": "Possible match — additional evidence needed",
+        "reasons": [
+          "Additional evidence is needed: upc."
+        ],
+        "missing_fields": [
+          "upc"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Buttered Vegetables"
+          },
+          {
+            "field": "brand",
+            "quote": "Taste of Deutschland"
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC 4 056489 122876"
+          },
+          {
+            "field": "all_lots",
+            "quote": "all lots"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "10.5 oz box"
+          }
+        ],
+        "notice_id": "FDA-LIDL-VEGETABLES-2024",
+        "delivery_id": "FDA-LIDL-VEGETABLES-2024-02"
+      },
+      "rationale": "This validation protocol requires a published UPC to be observed before establishing product identity; exact name/brand/size alone remains possible pending inspection."
+    },
+    {
+      "case_id": "FDA-LIDL-VEGETABLES-2024-03",
+      "notice_id": "FDA-LIDL-VEGETABLES-2024",
+      "expected_status": "POSSIBLE",
+      "actual_status": "POSSIBLE",
+      "correct": true,
+      "missing_fields": [
+        "upc"
+      ],
+      "expected_missing_fields": [
+        "upc"
+      ],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "POSSIBLE",
+        "label": "Possible match — additional evidence needed",
+        "reasons": [
+          "Additional evidence is needed: upc."
+        ],
+        "missing_fields": [
+          "upc"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Buttered Vegetables"
+          },
+          {
+            "field": "brand",
+            "quote": "Taste of Deutschland"
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC 4 056489 122876"
+          },
+          {
+            "field": "all_lots",
+            "quote": "all lots"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "10.5 oz box"
+          }
+        ],
+        "notice_id": "FDA-LIDL-VEGETABLES-2024",
+        "delivery_id": "FDA-LIDL-VEGETABLES-2024-03"
+      },
+      "rationale": "Similar wording and absent published UPC require inspection of the UPC to establish product identity."
+    },
+    {
+      "case_id": "FDA-LIDL-VEGETABLES-2024-04",
+      "notice_id": "FDA-LIDL-VEGETABLES-2024",
+      "expected_status": "NO_MATCH",
+      "actual_status": "NO_MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "reasons": [
+          "The recorded UPC is outside the complete supplied UPC list. This is scoped to this notice."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Buttered Vegetables"
+          },
+          {
+            "field": "brand",
+            "quote": "Taste of Deutschland"
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC 4 056489 122876"
+          },
+          {
+            "field": "all_lots",
+            "quote": "all lots"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "10.5 oz box"
+          }
+        ],
+        "notice_id": "FDA-LIDL-VEGETABLES-2024",
+        "delivery_id": "FDA-LIDL-VEGETABLES-2024-04"
+      },
+      "rationale": "Clearly unrelated synthetic UPC, brand and product under a complete one-product scope."
+    },
+    {
+      "case_id": "FDA-LIDL-VEGETABLES-2024-05",
+      "notice_id": "FDA-LIDL-VEGETABLES-2024",
+      "expected_status": "UNABLE",
+      "actual_status": "UNABLE",
+      "correct": true,
+      "missing_fields": [
+        "brand",
+        "upc"
+      ],
+      "expected_missing_fields": [
+        "brand",
+        "upc"
+      ],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "UNABLE",
+        "label": "Unable to assess",
+        "reasons": [
+          "The UPC matches but the recorded brand conflicts with the notice; inspect the label."
+        ],
+        "missing_fields": [
+          "brand",
+          "upc"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Buttered Vegetables"
+          },
+          {
+            "field": "brand",
+            "quote": "Taste of Deutschland"
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC 4 056489 122876"
+          },
+          {
+            "field": "all_lots",
+            "quote": "all lots"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "10.5 oz box"
+          }
+        ],
+        "notice_id": "FDA-LIDL-VEGETABLES-2024",
+        "delivery_id": "FDA-LIDL-VEGETABLES-2024-05"
+      },
+      "rationale": "Conflicting UPC and brand are not silently resolved by similarity."
+    },
+    {
+      "case_id": "FDA-ASLI-CINNAMON-2024-01",
+      "notice_id": "FDA-ASLI-CINNAMON-2024",
+      "expected_status": "MATCH",
+      "actual_status": "MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "MATCH",
+        "label": "Matches the supplied recall criteria",
+        "reasons": [
+          "Observed product identity and every supplied lot/date condition match."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Asli Cinnamon Powder"
+          },
+          {
+            "field": "brand",
+            "quote": "Asli Fine Foods"
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC# 703440150723"
+          },
+          {
+            "field": "lots",
+            "quote": "LOT# DDDLUS"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "7oz"
+          }
+        ],
+        "notice_id": "FDA-ASLI-CINNAMON-2024",
+        "delivery_id": "FDA-ASLI-CINNAMON-2024-01"
+      },
+      "rationale": "Exact product UPC and batch; notice has no expiry criterion."
+    },
+    {
+      "case_id": "FDA-ASLI-CINNAMON-2024-02",
+      "notice_id": "FDA-ASLI-CINNAMON-2024",
+      "expected_status": "POSSIBLE",
+      "actual_status": "POSSIBLE",
+      "correct": true,
+      "missing_fields": [
+        "lot"
+      ],
+      "expected_missing_fields": [
+        "lot"
+      ],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "POSSIBLE",
+        "label": "Possible match — additional evidence needed",
+        "reasons": [
+          "Additional evidence is needed: lot."
+        ],
+        "missing_fields": [
+          "lot"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Asli Cinnamon Powder"
+          },
+          {
+            "field": "brand",
+            "quote": "Asli Fine Foods"
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC# 703440150723"
+          },
+          {
+            "field": "lots",
+            "quote": "LOT# DDDLUS"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "7oz"
+          }
+        ],
+        "notice_id": "FDA-ASLI-CINNAMON-2024",
+        "delivery_id": "FDA-ASLI-CINNAMON-2024-02"
+      },
+      "rationale": "The listed lot must be checked on the physical package or receiving evidence."
+    },
+    {
+      "case_id": "FDA-ASLI-CINNAMON-2024-03",
+      "notice_id": "FDA-ASLI-CINNAMON-2024",
+      "expected_status": "NO_MATCH",
+      "actual_status": "NO_MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "reasons": [
+          "The observed lot is outside the complete enumerated lot list."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Asli Cinnamon Powder"
+          },
+          {
+            "field": "brand",
+            "quote": "Asli Fine Foods"
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC# 703440150723"
+          },
+          {
+            "field": "lots",
+            "quote": "LOT# DDDLUS"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "7oz"
+          }
+        ],
+        "notice_id": "FDA-ASLI-CINNAMON-2024",
+        "delivery_id": "FDA-ASLI-CINNAMON-2024-03"
+      },
+      "rationale": "A synthetic lookalike lot is outside the enumerated one-lot scope; letters are not corrected automatically."
+    },
+    {
+      "case_id": "FDA-ASLI-CINNAMON-2024-04",
+      "notice_id": "FDA-ASLI-CINNAMON-2024",
+      "expected_status": "MATCH",
+      "actual_status": "MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "MATCH",
+        "label": "Matches the supplied recall criteria",
+        "reasons": [
+          "Observed product identity and every supplied lot/date condition match."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Asli Cinnamon Powder"
+          },
+          {
+            "field": "brand",
+            "quote": "Asli Fine Foods"
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC# 703440150723"
+          },
+          {
+            "field": "lots",
+            "quote": "LOT# DDDLUS"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "7oz"
+          }
+        ],
+        "notice_id": "FDA-ASLI-CINNAMON-2024",
+        "delivery_id": "FDA-ASLI-CINNAMON-2024-04"
+      },
+      "rationale": "A different receiving description does not defeat the exact matching UPC and lot."
+    },
+    {
+      "case_id": "FDA-ASLI-CINNAMON-2024-05",
+      "notice_id": "FDA-ASLI-CINNAMON-2024",
+      "expected_status": "UNABLE",
+      "actual_status": "UNABLE",
+      "correct": true,
+      "missing_fields": [
+        "lot",
+        "upc"
+      ],
+      "expected_missing_fields": [
+        "lot",
+        "upc"
+      ],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "UNABLE",
+        "label": "Unable to assess",
+        "reasons": [
+          "Additional evidence is needed: lot, upc."
+        ],
+        "missing_fields": [
+          "lot",
+          "upc"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Asli Cinnamon Powder"
+          },
+          {
+            "field": "brand",
+            "quote": "Asli Fine Foods"
+          },
+          {
+            "field": "upcs",
+            "quote": "UPC# 703440150723"
+          },
+          {
+            "field": "lots",
+            "quote": "LOT# DDDLUS"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "7oz"
+          }
+        ],
+        "notice_id": "FDA-ASLI-CINNAMON-2024",
+        "delivery_id": "FDA-ASLI-CINNAMON-2024-05"
+      },
+      "rationale": "No usable product identity or batch information supplied."
+    },
+    {
+      "case_id": "FDA-SUNSPROUT-2022-01",
+      "notice_id": "FDA-SUNSPROUT-2022",
+      "expected_status": "MATCH",
+      "actual_status": "MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "MATCH",
+        "label": "Matches the supplied recall criteria",
+        "reasons": [
+          "Observed product identity and every supplied lot/date condition match."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Alfalfa Sprouts"
+          },
+          {
+            "field": "brand",
+            "quote": "Sun Sprouts"
+          },
+          {
+            "field": "lots",
+            "quote": "four lots (#4211, 5211, 3212, and 4212)"
+          },
+          {
+            "field": "date_range",
+            "quote": "best by dates between 12/10/22 and 1/7/23"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "4-ounce clamshells and 2.5lb packages"
+          }
+        ],
+        "notice_id": "FDA-SUNSPROUT-2022",
+        "delivery_id": "FDA-SUNSPROUT-2022-01"
+      },
+      "rationale": "Inclusive lower boundary of the documented best-by interval."
+    },
+    {
+      "case_id": "FDA-SUNSPROUT-2022-02",
+      "notice_id": "FDA-SUNSPROUT-2022",
+      "expected_status": "MATCH",
+      "actual_status": "MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "MATCH",
+        "label": "Matches the supplied recall criteria",
+        "reasons": [
+          "Observed product identity and every supplied lot/date condition match."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Alfalfa Sprouts"
+          },
+          {
+            "field": "brand",
+            "quote": "Sun Sprouts"
+          },
+          {
+            "field": "lots",
+            "quote": "four lots (#4211, 5211, 3212, and 4212)"
+          },
+          {
+            "field": "date_range",
+            "quote": "best by dates between 12/10/22 and 1/7/23"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "4-ounce clamshells and 2.5lb packages"
+          }
+        ],
+        "notice_id": "FDA-SUNSPROUT-2022",
+        "delivery_id": "FDA-SUNSPROUT-2022-02"
+      },
+      "rationale": "Inclusive upper boundary, one of four stated lots and an included package size."
+    },
+    {
+      "case_id": "FDA-SUNSPROUT-2022-03",
+      "notice_id": "FDA-SUNSPROUT-2022",
+      "expected_status": "NO_MATCH",
+      "actual_status": "NO_MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "reasons": [
+          "The observed best-by date is outside the supplied inclusive date range."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Alfalfa Sprouts"
+          },
+          {
+            "field": "brand",
+            "quote": "Sun Sprouts"
+          },
+          {
+            "field": "lots",
+            "quote": "four lots (#4211, 5211, 3212, and 4212)"
+          },
+          {
+            "field": "date_range",
+            "quote": "best by dates between 12/10/22 and 1/7/23"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "4-ounce clamshells and 2.5lb packages"
+          }
+        ],
+        "notice_id": "FDA-SUNSPROUT-2022",
+        "delivery_id": "FDA-SUNSPROUT-2022-03"
+      },
+      "rationale": "Date is outside the supplied inclusive interval. The synthetic record is evaluated only against the stated conjunction, not as proof of safety."
+    },
+    {
+      "case_id": "FDA-SUNSPROUT-2022-04",
+      "notice_id": "FDA-SUNSPROUT-2022",
+      "expected_status": "POSSIBLE",
+      "actual_status": "POSSIBLE",
+      "correct": true,
+      "missing_fields": [
+        "best_by"
+      ],
+      "expected_missing_fields": [
+        "best_by"
+      ],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "POSSIBLE",
+        "label": "Possible match — additional evidence needed",
+        "reasons": [
+          "Additional evidence is needed: best_by."
+        ],
+        "missing_fields": [
+          "best_by"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Alfalfa Sprouts"
+          },
+          {
+            "field": "brand",
+            "quote": "Sun Sprouts"
+          },
+          {
+            "field": "lots",
+            "quote": "four lots (#4211, 5211, 3212, and 4212)"
+          },
+          {
+            "field": "date_range",
+            "quote": "best by dates between 12/10/22 and 1/7/23"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "4-ounce clamshells and 2.5lb packages"
+          }
+        ],
+        "notice_id": "FDA-SUNSPROUT-2022",
+        "delivery_id": "FDA-SUNSPROUT-2022-04"
+      },
+      "rationale": "A known listed lot with no best-by evidence remains unresolved."
+    },
+    {
+      "case_id": "FDA-SUNSPROUT-2022-05",
+      "notice_id": "FDA-SUNSPROUT-2022",
+      "expected_status": "POSSIBLE",
+      "actual_status": "POSSIBLE",
+      "correct": true,
+      "missing_fields": [
+        "lot"
+      ],
+      "expected_missing_fields": [
+        "lot"
+      ],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "POSSIBLE",
+        "label": "Possible match — additional evidence needed",
+        "reasons": [
+          "Additional evidence is needed: lot."
+        ],
+        "missing_fields": [
+          "lot"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Alfalfa Sprouts"
+          },
+          {
+            "field": "brand",
+            "quote": "Sun Sprouts"
+          },
+          {
+            "field": "lots",
+            "quote": "four lots (#4211, 5211, 3212, and 4212)"
+          },
+          {
+            "field": "date_range",
+            "quote": "best by dates between 12/10/22 and 1/7/23"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "4-ounce clamshells and 2.5lb packages"
+          }
+        ],
+        "notice_id": "FDA-SUNSPROUT-2022",
+        "delivery_id": "FDA-SUNSPROUT-2022-05"
+      },
+      "rationale": "A date inside the range cannot substitute for the missing lot number."
+    },
+    {
+      "case_id": "FDA-MIGHTY-TAHINI-2023-01",
+      "notice_id": "FDA-MIGHTY-TAHINI-2023",
+      "expected_status": "MATCH",
+      "actual_status": "MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "MATCH",
+        "label": "Matches the supplied recall criteria",
+        "reasons": [
+          "Observed product identity and every supplied lot/date condition match."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Mighty Sesame 10.9 Oz Organic Tahini (Squeezable)"
+          },
+          {
+            "field": "brand",
+            "quote": "Mighty Sesame Co."
+          },
+          {
+            "field": "upcs",
+            "quote": "858313006208"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "9/25/23"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "10.9 Oz"
+          }
+        ],
+        "notice_id": "FDA-MIGHTY-TAHINI-2023",
+        "delivery_id": "FDA-MIGHTY-TAHINI-2023-01"
+      },
+      "rationale": "Exact UPC and printed expiration; no independent lot identifier is published."
+    },
+    {
+      "case_id": "FDA-MIGHTY-TAHINI-2023-02",
+      "notice_id": "FDA-MIGHTY-TAHINI-2023",
+      "expected_status": "POSSIBLE",
+      "actual_status": "POSSIBLE",
+      "correct": true,
+      "missing_fields": [
+        "best_by"
+      ],
+      "expected_missing_fields": [
+        "best_by"
+      ],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "POSSIBLE",
+        "label": "Possible match — additional evidence needed",
+        "reasons": [
+          "Additional evidence is needed: best_by."
+        ],
+        "missing_fields": [
+          "best_by"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Mighty Sesame 10.9 Oz Organic Tahini (Squeezable)"
+          },
+          {
+            "field": "brand",
+            "quote": "Mighty Sesame Co."
+          },
+          {
+            "field": "upcs",
+            "quote": "858313006208"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "9/25/23"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "10.9 Oz"
+          }
+        ],
+        "notice_id": "FDA-MIGHTY-TAHINI-2023",
+        "delivery_id": "FDA-MIGHTY-TAHINI-2023-02"
+      },
+      "rationale": "Required expiration date is absent."
+    },
+    {
+      "case_id": "FDA-MIGHTY-TAHINI-2023-03",
+      "notice_id": "FDA-MIGHTY-TAHINI-2023",
+      "expected_status": "NO_MATCH",
+      "actual_status": "NO_MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "reasons": [
+          "The observed best-by date is outside the complete supplied date list."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Mighty Sesame 10.9 Oz Organic Tahini (Squeezable)"
+          },
+          {
+            "field": "brand",
+            "quote": "Mighty Sesame Co."
+          },
+          {
+            "field": "upcs",
+            "quote": "858313006208"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "9/25/23"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "10.9 Oz"
+          }
+        ],
+        "notice_id": "FDA-MIGHTY-TAHINI-2023",
+        "delivery_id": "FDA-MIGHTY-TAHINI-2023-03"
+      },
+      "rationale": "A different printed expiration is outside this one-date historical scope."
+    },
+    {
+      "case_id": "FDA-MIGHTY-TAHINI-2023-04",
+      "notice_id": "FDA-MIGHTY-TAHINI-2023",
+      "expected_status": "MATCH",
+      "actual_status": "MATCH",
+      "correct": true,
+      "missing_fields": [],
+      "expected_missing_fields": [],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "MATCH",
+        "label": "Matches the supplied recall criteria",
+        "reasons": [
+          "Observed product identity and every supplied lot/date condition match."
+        ],
+        "missing_fields": [],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Mighty Sesame 10.9 Oz Organic Tahini (Squeezable)"
+          },
+          {
+            "field": "brand",
+            "quote": "Mighty Sesame Co."
+          },
+          {
+            "field": "upcs",
+            "quote": "858313006208"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "9/25/23"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "10.9 Oz"
+          }
+        ],
+        "notice_id": "FDA-MIGHTY-TAHINI-2023",
+        "delivery_id": "FDA-MIGHTY-TAHINI-2023-04"
+      },
+      "rationale": "Exact UPC and expiration take precedence over benign receiving-description variation."
+    },
+    {
+      "case_id": "FDA-MIGHTY-TAHINI-2023-05",
+      "notice_id": "FDA-MIGHTY-TAHINI-2023",
+      "expected_status": "UNABLE",
+      "actual_status": "UNABLE",
+      "correct": true,
+      "missing_fields": [
+        "best_by",
+        "upc"
+      ],
+      "expected_missing_fields": [
+        "best_by",
+        "upc"
+      ],
+      "missing_fields_correct": true,
+      "finding": {
+        "status": "UNABLE",
+        "label": "Unable to assess",
+        "reasons": [
+          "Additional evidence is needed: best_by, upc."
+        ],
+        "missing_fields": [
+          "best_by",
+          "upc"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Mighty Sesame 10.9 Oz Organic Tahini (Squeezable)"
+          },
+          {
+            "field": "brand",
+            "quote": "Mighty Sesame Co."
+          },
+          {
+            "field": "upcs",
+            "quote": "858313006208"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "9/25/23"
+          },
+          {
+            "field": "package_sizes",
+            "quote": "10.9 Oz"
+          }
+        ],
+        "notice_id": "FDA-MIGHTY-TAHINI-2023",
+        "delivery_id": "FDA-MIGHTY-TAHINI-2023-05"
+      },
+      "rationale": "No identity or required date evidence is available."
+    }
+  ]
+}

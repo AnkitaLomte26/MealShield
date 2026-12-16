@@ -1,0 +1,2908 @@
+{
+  "synthetic_replay": true,
+  "model_calls": 0,
+  "steps": [
+    {
+      "step": "1. Missing lot",
+      "finding": "POSSIBLE",
+      "plan_version": 1,
+      "plan_status": "BLOCKED",
+      "approved": false,
+      "recipe": "SPINACH_RICE"
+    },
+    {
+      "step": "2. Lot outside this recall",
+      "finding": "NO_MATCH",
+      "plan_version": 2,
+      "plan_status": "READY_FOR_REVIEW",
+      "approved": false,
+      "recipe": "SPINACH_RICE"
+    },
+    {
+      "step": "3. Initial approval",
+      "finding": "NO_MATCH",
+      "plan_version": 2,
+      "plan_status": "READY_FOR_REVIEW",
+      "approved": true,
+      "recipe": "SPINACH_RICE"
+    },
+    {
+      "step": "4. Corrected lot matches recall",
+      "finding": "MATCH",
+      "plan_version": 3,
+      "plan_status": "BLOCKED",
+      "approved": false,
+      "recipe": "SPINACH_RICE"
+    },
+    {
+      "step": "5. Checked replacement",
+      "finding": "MATCH",
+      "plan_version": 4,
+      "plan_status": "READY_FOR_REVIEW",
+      "approved": false,
+      "recipe": "PEA_RICE"
+    },
+    {
+      "step": "6. Revised approval",
+      "finding": "MATCH",
+      "plan_version": 4,
+      "plan_status": "READY_FOR_REVIEW",
+      "approved": true,
+      "recipe": "PEA_RICE"
+    }
+  ],
+  "case": {
+    "id": "historical-school-replay-001",
+    "scenario_id": "historical-school-replay-001",
+    "synthetic": true,
+    "service_date": "2022-01-20",
+    "description": "Historical recall replay with synthetic kitchen records; not a current food alert.",
+    "kitchens": [
+      {
+        "id": "NORTH",
+        "name": "Maple Grove",
+        "restricted_allergens": [
+          "milk"
+        ],
+        "restricted_ingredients": [],
+        "constraint_version": 1
+      },
+      {
+        "id": "EAST",
+        "name": "Riverside",
+        "restricted_allergens": [
+          "soy"
+        ],
+        "restricted_ingredients": [],
+        "constraint_version": 1
+      },
+      {
+        "id": "WEST",
+        "name": "Hillview",
+        "restricted_allergens": [],
+        "restricted_ingredients": [],
+        "constraint_version": 1
+      }
+    ],
+    "recipes": [
+      {
+        "id": "SPINACH_RICE",
+        "name": "Spinach and rice bowl",
+        "version": 1,
+        "metadata_complete": true,
+        "allergens": [],
+        "ingredients": [
+          {
+            "ingredient_id": "spinach",
+            "quantity_per_serving": 0.03,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "rice",
+            "quantity_per_serving": 0.06,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "oil",
+            "quantity_per_serving": 0.003,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          }
+        ]
+      },
+      {
+        "id": "PEA_RICE",
+        "name": "Pea and rice bowl",
+        "version": 1,
+        "metadata_complete": true,
+        "allergens": [],
+        "ingredients": [
+          {
+            "ingredient_id": "peas",
+            "quantity_per_serving": 0.03,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "rice",
+            "quantity_per_serving": 0.06,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "oil",
+            "quantity_per_serving": 0.003,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          }
+        ]
+      },
+      {
+        "id": "CHICKPEA_RICE",
+        "name": "Chickpea and tomato rice",
+        "version": 1,
+        "metadata_complete": true,
+        "allergens": [],
+        "ingredients": [
+          {
+            "ingredient_id": "chickpeas",
+            "quantity_per_serving": 0.04,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "rice",
+            "quantity_per_serving": 0.06,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "tomato",
+            "quantity_per_serving": 0.025,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          }
+        ]
+      },
+      {
+        "id": "SPINACH_LENTILS",
+        "name": "Spinach and lentil bowl",
+        "version": 1,
+        "metadata_complete": true,
+        "allergens": [],
+        "ingredients": [
+          {
+            "ingredient_id": "spinach",
+            "quantity_per_serving": 0.03,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "lentils",
+            "quantity_per_serving": 0.05,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "rice",
+            "quantity_per_serving": 0.04,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          }
+        ]
+      },
+      {
+        "id": "CARROT_LENTILS",
+        "name": "Carrot and lentil bowl",
+        "version": 1,
+        "metadata_complete": true,
+        "allergens": [],
+        "ingredients": [
+          {
+            "ingredient_id": "carrot",
+            "quantity_per_serving": 0.03,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "lentils",
+            "quantity_per_serving": 0.05,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "rice",
+            "quantity_per_serving": 0.04,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          }
+        ]
+      },
+      {
+        "id": "CORN_PASTA",
+        "name": "Corn and tomato pasta",
+        "version": 1,
+        "metadata_complete": true,
+        "allergens": [
+          "wheat"
+        ],
+        "ingredients": [
+          {
+            "ingredient_id": "corn",
+            "quantity_per_serving": 0.03,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "pasta",
+            "quantity_per_serving": 0.07,
+            "unit": "kg",
+            "allergens": [
+              "wheat"
+            ],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "tomato",
+            "quantity_per_serving": 0.03,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          }
+        ]
+      },
+      {
+        "id": "CHEESE_PASTA",
+        "name": "Cheese and tomato pasta",
+        "version": 1,
+        "metadata_complete": true,
+        "allergens": [
+          "milk",
+          "wheat"
+        ],
+        "ingredients": [
+          {
+            "ingredient_id": "cheese",
+            "quantity_per_serving": 0.025,
+            "unit": "kg",
+            "allergens": [
+              "milk"
+            ],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "pasta",
+            "quantity_per_serving": 0.07,
+            "unit": "kg",
+            "allergens": [
+              "wheat"
+            ],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "tomato",
+            "quantity_per_serving": 0.03,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          }
+        ]
+      },
+      {
+        "id": "VEGETABLE_RICE",
+        "name": "Carrot and corn rice",
+        "version": 1,
+        "metadata_complete": true,
+        "allergens": [],
+        "ingredients": [
+          {
+            "ingredient_id": "carrot",
+            "quantity_per_serving": 0.025,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "corn",
+            "quantity_per_serving": 0.025,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          },
+          {
+            "ingredient_id": "rice",
+            "quantity_per_serving": 0.06,
+            "unit": "kg",
+            "allergens": [],
+            "metadata_complete": true
+          }
+        ]
+      }
+    ],
+    "deliveries": [
+      {
+        "id": "NORTH-SPINACH",
+        "kitchen_id": "NORTH",
+        "ingredient_id": "spinach",
+        "product_name": "Frozen Chopped Spinach",
+        "brand": "Lidl",
+        "upc": null,
+        "lot": "R17742",
+        "best_by": "2023-09-10",
+        "package_size": "12 oz",
+        "quantity": 6,
+        "unit": "kg",
+        "version": 3,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "NORTH-RICE",
+        "kitchen_id": "NORTH",
+        "ingredient_id": "rice",
+        "product_name": "Demo rice",
+        "brand": "Synthetic Pantry",
+        "upc": "990000000000",
+        "lot": "DEMO-NORTH-0",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 18,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "NORTH-OIL",
+        "kitchen_id": "NORTH",
+        "ingredient_id": "oil",
+        "product_name": "Demo oil",
+        "brand": "Synthetic Pantry",
+        "upc": "990000000001",
+        "lot": "DEMO-NORTH-1",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 1.2,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "NORTH-PEAS",
+        "kitchen_id": "NORTH",
+        "ingredient_id": "peas",
+        "product_name": "Demo peas",
+        "brand": "Synthetic Pantry",
+        "upc": "990000000002",
+        "lot": "DEMO-NORTH-2",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 5,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "NORTH-CHICKPEAS",
+        "kitchen_id": "NORTH",
+        "ingredient_id": "chickpeas",
+        "product_name": "Demo chickpeas",
+        "brand": "Synthetic Pantry",
+        "upc": "990000000003",
+        "lot": "DEMO-NORTH-3",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 8,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "NORTH-LENTILS",
+        "kitchen_id": "NORTH",
+        "ingredient_id": "lentils",
+        "product_name": "Demo lentils",
+        "brand": "Synthetic Pantry",
+        "upc": "990000000004",
+        "lot": "DEMO-NORTH-4",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 8,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "NORTH-TOMATO",
+        "kitchen_id": "NORTH",
+        "ingredient_id": "tomato",
+        "product_name": "Demo tomato",
+        "brand": "Synthetic Pantry",
+        "upc": "990000000005",
+        "lot": "DEMO-NORTH-5",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 7,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "NORTH-CARROT",
+        "kitchen_id": "NORTH",
+        "ingredient_id": "carrot",
+        "product_name": "Demo carrot",
+        "brand": "Synthetic Pantry",
+        "upc": "990000000006",
+        "lot": "DEMO-NORTH-6",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 6,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "NORTH-CORN",
+        "kitchen_id": "NORTH",
+        "ingredient_id": "corn",
+        "product_name": "Demo corn",
+        "brand": "Synthetic Pantry",
+        "upc": "990000000007",
+        "lot": "DEMO-NORTH-7",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 5,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "NORTH-PASTA",
+        "kitchen_id": "NORTH",
+        "ingredient_id": "pasta",
+        "product_name": "Demo pasta",
+        "brand": "Synthetic Pantry",
+        "upc": "990000000008",
+        "lot": "DEMO-NORTH-8",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 12,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [
+          "wheat"
+        ],
+        "metadata_complete": true
+      },
+      {
+        "id": "NORTH-CHEESE",
+        "kitchen_id": "NORTH",
+        "ingredient_id": "cheese",
+        "product_name": "Demo cheese",
+        "brand": "Synthetic Pantry",
+        "upc": "990000000009",
+        "lot": "DEMO-NORTH-9",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 3,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [
+          "milk"
+        ],
+        "metadata_complete": true
+      },
+      {
+        "id": "EAST-SPINACH",
+        "kitchen_id": "EAST",
+        "ingredient_id": "spinach",
+        "product_name": "Frozen Chopped Spinach",
+        "brand": "Lidl",
+        "upc": null,
+        "lot": "R17742",
+        "best_by": "2023-09-10",
+        "package_size": "12 oz",
+        "quantity": 5,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "EAST-RICE",
+        "kitchen_id": "EAST",
+        "ingredient_id": "rice",
+        "product_name": "Demo rice",
+        "brand": "Synthetic Pantry",
+        "upc": "990100000000",
+        "lot": "DEMO-EAST-0",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 18,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "EAST-OIL",
+        "kitchen_id": "EAST",
+        "ingredient_id": "oil",
+        "product_name": "Demo oil",
+        "brand": "Synthetic Pantry",
+        "upc": "990100000001",
+        "lot": "DEMO-EAST-1",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 1.2,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "EAST-PEAS",
+        "kitchen_id": "EAST",
+        "ingredient_id": "peas",
+        "product_name": "Demo peas",
+        "brand": "Synthetic Pantry",
+        "upc": "990100000002",
+        "lot": "DEMO-EAST-2",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 5,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "EAST-CHICKPEAS",
+        "kitchen_id": "EAST",
+        "ingredient_id": "chickpeas",
+        "product_name": "Demo chickpeas",
+        "brand": "Synthetic Pantry",
+        "upc": "990100000003",
+        "lot": "DEMO-EAST-3",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 8,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "EAST-LENTILS",
+        "kitchen_id": "EAST",
+        "ingredient_id": "lentils",
+        "product_name": "Demo lentils",
+        "brand": "Synthetic Pantry",
+        "upc": "990100000004",
+        "lot": "DEMO-EAST-4",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 8,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "EAST-TOMATO",
+        "kitchen_id": "EAST",
+        "ingredient_id": "tomato",
+        "product_name": "Demo tomato",
+        "brand": "Synthetic Pantry",
+        "upc": "990100000005",
+        "lot": "DEMO-EAST-5",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 7,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "EAST-CARROT",
+        "kitchen_id": "EAST",
+        "ingredient_id": "carrot",
+        "product_name": "Demo carrot",
+        "brand": "Synthetic Pantry",
+        "upc": "990100000006",
+        "lot": "DEMO-EAST-6",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 6,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "EAST-CORN",
+        "kitchen_id": "EAST",
+        "ingredient_id": "corn",
+        "product_name": "Demo corn",
+        "brand": "Synthetic Pantry",
+        "upc": "990100000007",
+        "lot": "DEMO-EAST-7",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 5,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "EAST-PASTA",
+        "kitchen_id": "EAST",
+        "ingredient_id": "pasta",
+        "product_name": "Demo pasta",
+        "brand": "Synthetic Pantry",
+        "upc": "990100000008",
+        "lot": "DEMO-EAST-8",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 12,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [
+          "wheat"
+        ],
+        "metadata_complete": true
+      },
+      {
+        "id": "EAST-CHEESE",
+        "kitchen_id": "EAST",
+        "ingredient_id": "cheese",
+        "product_name": "Demo cheese",
+        "brand": "Synthetic Pantry",
+        "upc": "990100000009",
+        "lot": "DEMO-EAST-9",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 3,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [
+          "milk"
+        ],
+        "metadata_complete": true
+      },
+      {
+        "id": "WEST-SPINACH",
+        "kitchen_id": "WEST",
+        "ingredient_id": "spinach",
+        "product_name": "Frozen Chopped Spinach",
+        "brand": "Lidl",
+        "upc": null,
+        "lot": "R18000",
+        "best_by": "2023-09-10",
+        "package_size": "12 oz",
+        "quantity": 4,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "WEST-RICE",
+        "kitchen_id": "WEST",
+        "ingredient_id": "rice",
+        "product_name": "Demo rice",
+        "brand": "Synthetic Pantry",
+        "upc": "990200000000",
+        "lot": "DEMO-WEST-0",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 18,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "WEST-OIL",
+        "kitchen_id": "WEST",
+        "ingredient_id": "oil",
+        "product_name": "Demo oil",
+        "brand": "Synthetic Pantry",
+        "upc": "990200000001",
+        "lot": "DEMO-WEST-1",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 1.2,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "WEST-PEAS",
+        "kitchen_id": "WEST",
+        "ingredient_id": "peas",
+        "product_name": "Demo peas",
+        "brand": "Synthetic Pantry",
+        "upc": "990200000002",
+        "lot": "DEMO-WEST-2",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 5,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "WEST-CHICKPEAS",
+        "kitchen_id": "WEST",
+        "ingredient_id": "chickpeas",
+        "product_name": "Demo chickpeas",
+        "brand": "Synthetic Pantry",
+        "upc": "990200000003",
+        "lot": "DEMO-WEST-3",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 8,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "WEST-LENTILS",
+        "kitchen_id": "WEST",
+        "ingredient_id": "lentils",
+        "product_name": "Demo lentils",
+        "brand": "Synthetic Pantry",
+        "upc": "990200000004",
+        "lot": "DEMO-WEST-4",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 8,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "WEST-TOMATO",
+        "kitchen_id": "WEST",
+        "ingredient_id": "tomato",
+        "product_name": "Demo tomato",
+        "brand": "Synthetic Pantry",
+        "upc": "990200000005",
+        "lot": "DEMO-WEST-5",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 7,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "WEST-CARROT",
+        "kitchen_id": "WEST",
+        "ingredient_id": "carrot",
+        "product_name": "Demo carrot",
+        "brand": "Synthetic Pantry",
+        "upc": "990200000006",
+        "lot": "DEMO-WEST-6",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 6,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "WEST-CORN",
+        "kitchen_id": "WEST",
+        "ingredient_id": "corn",
+        "product_name": "Demo corn",
+        "brand": "Synthetic Pantry",
+        "upc": "990200000007",
+        "lot": "DEMO-WEST-7",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 5,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [],
+        "metadata_complete": true
+      },
+      {
+        "id": "WEST-PASTA",
+        "kitchen_id": "WEST",
+        "ingredient_id": "pasta",
+        "product_name": "Demo pasta",
+        "brand": "Synthetic Pantry",
+        "upc": "990200000008",
+        "lot": "DEMO-WEST-8",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 12,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [
+          "wheat"
+        ],
+        "metadata_complete": true
+      },
+      {
+        "id": "WEST-CHEESE",
+        "kitchen_id": "WEST",
+        "ingredient_id": "cheese",
+        "product_name": "Demo cheese",
+        "brand": "Synthetic Pantry",
+        "upc": "990200000009",
+        "lot": "DEMO-WEST-9",
+        "best_by": "2023-12-31",
+        "package_size": "1 kg",
+        "quantity": 3,
+        "unit": "kg",
+        "version": 1,
+        "allergens": [
+          "milk"
+        ],
+        "metadata_complete": true
+      }
+    ],
+    "menus": [
+      {
+        "kitchen_id": "NORTH",
+        "recipe_id": "SPINACH_RICE",
+        "servings": 120
+      },
+      {
+        "kitchen_id": "EAST",
+        "recipe_id": "SPINACH_LENTILS",
+        "servings": 100
+      },
+      {
+        "kitchen_id": "WEST",
+        "recipe_id": "SPINACH_RICE",
+        "servings": 80
+      }
+    ],
+    "schema_version": 1,
+    "revision": 4,
+    "plans": {
+      "NORTH": {
+        "kitchen_id": "NORTH",
+        "recipe_id": "PEA_RICE",
+        "recipe_name": "Pea and rice bowl",
+        "servings": 120,
+        "status": "READY_FOR_REVIEW",
+        "issues": [],
+        "requirements": [
+          {
+            "ingredient_id": "peas",
+            "unit": "kg",
+            "required": 3.6,
+            "available": 5.0,
+            "shortage": 0.0
+          },
+          {
+            "ingredient_id": "rice",
+            "unit": "kg",
+            "required": 7.2,
+            "available": 18.0,
+            "shortage": 0.0
+          },
+          {
+            "ingredient_id": "oil",
+            "unit": "kg",
+            "required": 0.36,
+            "available": 1.2,
+            "shortage": 0.0
+          }
+        ],
+        "allocations": [
+          {
+            "delivery_id": "NORTH-PEAS",
+            "ingredient_id": "peas",
+            "quantity": 3.6,
+            "unit": "kg",
+            "delivery_version": 1
+          },
+          {
+            "delivery_id": "NORTH-RICE",
+            "ingredient_id": "rice",
+            "quantity": 7.2,
+            "unit": "kg",
+            "delivery_version": 1
+          },
+          {
+            "delivery_id": "NORTH-OIL",
+            "ingredient_id": "oil",
+            "quantity": 0.36,
+            "unit": "kg",
+            "delivery_version": 1
+          }
+        ],
+        "version": 4,
+        "input_fingerprint": "2bba3f70f18ee942d37a7781830f75108b15ba60f1ca4467850fda772432ba81",
+        "source_versions": {
+          "FDA-LIDL-SPINACH-2022": "7024f4a5fbac7773"
+        },
+        "approval": {
+          "status": "APPROVED",
+          "actor": "Synthetic manager review",
+          "at": "2026-12-08T18:06:07+00:00",
+          "plan_version": 4,
+          "input_fingerprint": "2bba3f70f18ee942d37a7781830f75108b15ba60f1ca4467850fda772432ba81",
+          "source_versions": {
+            "FDA-LIDL-SPINACH-2022": "7024f4a5fbac7773"
+          },
+          "recipe_version": 1,
+          "constraint_version": 1,
+          "inventory_versions": {
+            "NORTH-PEAS": 1,
+            "NORTH-RICE": 1,
+            "NORTH-OIL": 1
+          }
+        },
+        "approval_history": [
+          {
+            "status": "INVALIDATED",
+            "actor": "Synthetic manager review",
+            "at": "2026-12-08T18:06:07+00:00",
+            "plan_version": 2,
+            "input_fingerprint": "c913580943e375095e3c240025fa32ed64e607bde3752f1009d113f63adac76f",
+            "source_versions": {
+              "FDA-LIDL-SPINACH-2022": "7024f4a5fbac7773"
+            },
+            "recipe_version": 1,
+            "constraint_version": 1,
+            "inventory_versions": {
+              "NORTH-SPINACH": 2,
+              "NORTH-RICE": 1,
+              "NORTH-OIL": 1
+            },
+            "invalidated_at": "2026-12-08T18:06:07+00:00",
+            "reason": "Relevant inputs or the plan changed."
+          }
+        ],
+        "limitations": "Checks cover recorded quantities and declared ingredient constraints only; no physical-food or full nutrition certification."
+      },
+      "EAST": {
+        "kitchen_id": "EAST",
+        "recipe_id": "SPINACH_LENTILS",
+        "recipe_name": "Spinach and lentil bowl",
+        "servings": 100,
+        "status": "BLOCKED",
+        "issues": [
+          "Shortage: spinach needs 3.00 kg; only 0 kg passes the recorded checks."
+        ],
+        "requirements": [
+          {
+            "ingredient_id": "spinach",
+            "unit": "kg",
+            "required": 3.0,
+            "available": 0.0,
+            "shortage": 3.0
+          },
+          {
+            "ingredient_id": "lentils",
+            "unit": "kg",
+            "required": 5.0,
+            "available": 8.0,
+            "shortage": 0.0
+          },
+          {
+            "ingredient_id": "rice",
+            "unit": "kg",
+            "required": 4.0,
+            "available": 18.0,
+            "shortage": 0.0
+          }
+        ],
+        "allocations": [
+          {
+            "delivery_id": "EAST-LENTILS",
+            "ingredient_id": "lentils",
+            "quantity": 5.0,
+            "unit": "kg",
+            "delivery_version": 1
+          },
+          {
+            "delivery_id": "EAST-RICE",
+            "ingredient_id": "rice",
+            "quantity": 4.0,
+            "unit": "kg",
+            "delivery_version": 1
+          }
+        ],
+        "version": 1,
+        "input_fingerprint": "158bb5f4935c11c6793711fafeb5ce730f55707de25f28f0ac050b4fa1ba38a3",
+        "source_versions": {
+          "FDA-LIDL-SPINACH-2022": "7024f4a5fbac7773"
+        },
+        "approval": null,
+        "approval_history": [],
+        "limitations": "Checks cover recorded quantities and declared ingredient constraints only; no physical-food or full nutrition certification."
+      },
+      "WEST": {
+        "kitchen_id": "WEST",
+        "recipe_id": "SPINACH_RICE",
+        "recipe_name": "Spinach and rice bowl",
+        "servings": 80,
+        "status": "READY_FOR_REVIEW",
+        "issues": [],
+        "requirements": [
+          {
+            "ingredient_id": "spinach",
+            "unit": "kg",
+            "required": 2.4,
+            "available": 4.0,
+            "shortage": 0.0
+          },
+          {
+            "ingredient_id": "rice",
+            "unit": "kg",
+            "required": 4.8,
+            "available": 18.0,
+            "shortage": 0.0
+          },
+          {
+            "ingredient_id": "oil",
+            "unit": "kg",
+            "required": 0.24,
+            "available": 1.2,
+            "shortage": 0.0
+          }
+        ],
+        "allocations": [
+          {
+            "delivery_id": "WEST-SPINACH",
+            "ingredient_id": "spinach",
+            "quantity": 2.4,
+            "unit": "kg",
+            "delivery_version": 1
+          },
+          {
+            "delivery_id": "WEST-RICE",
+            "ingredient_id": "rice",
+            "quantity": 4.8,
+            "unit": "kg",
+            "delivery_version": 1
+          },
+          {
+            "delivery_id": "WEST-OIL",
+            "ingredient_id": "oil",
+            "quantity": 0.24,
+            "unit": "kg",
+            "delivery_version": 1
+          }
+        ],
+        "version": 1,
+        "input_fingerprint": "97b8fe991ffe05cf9c57e30559e50d761b1c689a0d3b18d6916e2ad688236a5e",
+        "source_versions": {
+          "FDA-LIDL-SPINACH-2022": "7024f4a5fbac7773"
+        },
+        "approval": null,
+        "approval_history": [],
+        "limitations": "Checks cover recorded quantities and declared ingredient constraints only; no physical-food or full nutrition certification."
+      }
+    },
+    "tasks": [
+      {
+        "id": "inspection-NORTH-SPINACH",
+        "type": "INSPECTION",
+        "status": "RESOLVED",
+        "delivery_id": "NORTH-SPINACH",
+        "kitchen_id": "NORTH",
+        "fields": [
+          "lot"
+        ],
+        "instruction": "Inspect delivery NORTH-SPINACH: record batch / lot number. Preserve the observed value exactly.",
+        "resolved_at": "2026-12-08T18:06:07+00:00"
+      }
+    ],
+    "assessments": {
+      "NORTH-SPINACH": {
+        "status": "MATCH",
+        "label": "Matches the supplied recall criteria",
+        "delivery_id": "NORTH-SPINACH",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "MATCH",
+            "label": "Matches the supplied recall criteria",
+            "reasons": [
+              "Observed product identity and every supplied lot/date condition match."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "NORTH-SPINACH"
+          }
+        ],
+        "reasons": [
+          "Observed product identity and every supplied lot/date condition match."
+        ]
+      },
+      "NORTH-RICE": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "NORTH-RICE",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "NORTH-RICE"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "NORTH-OIL": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "NORTH-OIL",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "NORTH-OIL"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "NORTH-PEAS": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "NORTH-PEAS",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "NORTH-PEAS"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "NORTH-CHICKPEAS": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "NORTH-CHICKPEAS",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "NORTH-CHICKPEAS"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "NORTH-LENTILS": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "NORTH-LENTILS",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "NORTH-LENTILS"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "NORTH-TOMATO": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "NORTH-TOMATO",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "NORTH-TOMATO"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "NORTH-CARROT": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "NORTH-CARROT",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "NORTH-CARROT"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "NORTH-CORN": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "NORTH-CORN",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "NORTH-CORN"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "NORTH-PASTA": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "NORTH-PASTA",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "NORTH-PASTA"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "NORTH-CHEESE": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "NORTH-CHEESE",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "NORTH-CHEESE"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "EAST-SPINACH": {
+        "status": "MATCH",
+        "label": "Matches the supplied recall criteria",
+        "delivery_id": "EAST-SPINACH",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "MATCH",
+            "label": "Matches the supplied recall criteria",
+            "reasons": [
+              "Observed product identity and every supplied lot/date condition match."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "EAST-SPINACH"
+          }
+        ],
+        "reasons": [
+          "Observed product identity and every supplied lot/date condition match."
+        ]
+      },
+      "EAST-RICE": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "EAST-RICE",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "EAST-RICE"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "EAST-OIL": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "EAST-OIL",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "EAST-OIL"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "EAST-PEAS": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "EAST-PEAS",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "EAST-PEAS"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "EAST-CHICKPEAS": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "EAST-CHICKPEAS",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "EAST-CHICKPEAS"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "EAST-LENTILS": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "EAST-LENTILS",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "EAST-LENTILS"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "EAST-TOMATO": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "EAST-TOMATO",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "EAST-TOMATO"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "EAST-CARROT": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "EAST-CARROT",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "EAST-CARROT"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "EAST-CORN": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "EAST-CORN",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "EAST-CORN"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "EAST-PASTA": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "EAST-PASTA",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "EAST-PASTA"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "EAST-CHEESE": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "EAST-CHEESE",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "EAST-CHEESE"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "WEST-SPINACH": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "WEST-SPINACH",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The observed lot is outside the complete enumerated lot list."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "WEST-SPINACH"
+          }
+        ],
+        "reasons": [
+          "The observed lot is outside the complete enumerated lot list."
+        ]
+      },
+      "WEST-RICE": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "WEST-RICE",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "WEST-RICE"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "WEST-OIL": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "WEST-OIL",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "WEST-OIL"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "WEST-PEAS": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "WEST-PEAS",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "WEST-PEAS"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "WEST-CHICKPEAS": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "WEST-CHICKPEAS",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "WEST-CHICKPEAS"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "WEST-LENTILS": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "WEST-LENTILS",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "WEST-LENTILS"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "WEST-TOMATO": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "WEST-TOMATO",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "WEST-TOMATO"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "WEST-CARROT": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "WEST-CARROT",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "WEST-CARROT"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "WEST-CORN": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "WEST-CORN",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "WEST-CORN"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "WEST-PASTA": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "WEST-PASTA",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "WEST-PASTA"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      },
+      "WEST-CHEESE": {
+        "status": "NO_MATCH",
+        "label": "No match to the supplied recall criteria",
+        "delivery_id": "WEST-CHEESE",
+        "missing_fields": [],
+        "comparisons": [
+          {
+            "status": "NO_MATCH",
+            "label": "No match to the supplied recall criteria",
+            "reasons": [
+              "The explicitly recorded brand differs from the complete supplied single-brand scope."
+            ],
+            "missing_fields": [],
+            "evidence": [
+              {
+                "field": "product_name",
+                "quote": "Frozen Chopped Spinach"
+              },
+              {
+                "field": "brand",
+                "quote": "Lidl"
+              },
+              {
+                "field": "lots",
+                "quote": "lot # R17742 or R17963"
+              },
+              {
+                "field": "best_by_dates",
+                "quote": "best by date of 09/10/23."
+              },
+              {
+                "field": "package_sizes",
+                "quote": "12-ounce"
+              },
+              {
+                "field": "scope_complete",
+                "quote": "specific lots"
+              }
+            ],
+            "notice_id": "FDA-LIDL-SPINACH-2022",
+            "delivery_id": "WEST-CHEESE"
+          }
+        ],
+        "reasons": [
+          "The explicitly recorded brand differs from the complete supplied single-brand scope."
+        ]
+      }
+    },
+    "audit": [
+      {
+        "sequence": 1,
+        "at": "2026-12-08T18:06:07+00:00",
+        "event": "case_created",
+        "actor": "system",
+        "scenario_id": "historical-school-replay-001"
+      },
+      {
+        "sequence": 2,
+        "at": "2026-12-08T18:06:07+00:00",
+        "event": "assessments_updated",
+        "actor": "system",
+        "revision": 2
+      },
+      {
+        "sequence": 3,
+        "at": "2026-12-08T18:06:07+00:00",
+        "event": "plan_proposed",
+        "actor": "system",
+        "kitchen_id": "NORTH",
+        "recipe_id": "SPINACH_RICE",
+        "version": 1,
+        "status": "BLOCKED"
+      },
+      {
+        "sequence": 4,
+        "at": "2026-12-08T18:06:07+00:00",
+        "event": "plan_proposed",
+        "actor": "system",
+        "kitchen_id": "EAST",
+        "recipe_id": "SPINACH_LENTILS",
+        "version": 1,
+        "status": "BLOCKED"
+      },
+      {
+        "sequence": 5,
+        "at": "2026-12-08T18:06:07+00:00",
+        "event": "plan_proposed",
+        "actor": "system",
+        "kitchen_id": "WEST",
+        "recipe_id": "SPINACH_RICE",
+        "version": 1,
+        "status": "READY_FOR_REVIEW"
+      },
+      {
+        "sequence": 6,
+        "at": "2026-12-08T18:06:07+00:00",
+        "event": "inspection_recorded",
+        "actor": "Synthetic staff observation",
+        "delivery_id": "NORTH-SPINACH",
+        "correction": false,
+        "changes": {
+          "lot": {
+            "before": null,
+            "after": "R18000"
+          }
+        }
+      },
+      {
+        "sequence": 7,
+        "at": "2026-12-08T18:06:07+00:00",
+        "event": "assessments_updated",
+        "actor": "system",
+        "revision": 3
+      },
+      {
+        "sequence": 8,
+        "at": "2026-12-08T18:06:07+00:00",
+        "event": "plan_proposed",
+        "actor": "system",
+        "kitchen_id": "NORTH",
+        "recipe_id": "SPINACH_RICE",
+        "version": 2,
+        "status": "READY_FOR_REVIEW"
+      },
+      {
+        "sequence": 9,
+        "at": "2026-12-08T18:06:07+00:00",
+        "event": "plan_approved",
+        "actor": "Synthetic manager review",
+        "kitchen_id": "NORTH",
+        "plan_version": 2
+      },
+      {
+        "sequence": 10,
+        "at": "2026-12-08T18:06:07+00:00",
+        "event": "inspection_recorded",
+        "actor": "Synthetic staff correction",
+        "delivery_id": "NORTH-SPINACH",
+        "correction": true,
+        "changes": {
+          "lot": {
+            "before": "R18000",
+            "after": "R17742"
+          }
+        }
+      },
+      {
+        "sequence": 11,
+        "at": "2026-12-08T18:06:07+00:00",
+        "event": "assessments_updated",
+        "actor": "system",
+        "revision": 4
+      },
+      {
+        "sequence": 12,
+        "at": "2026-12-08T18:06:07+00:00",
+        "event": "approval_invalidated",
+        "actor": "system",
+        "kitchen_id": "NORTH",
+        "previous_version": 2,
+        "new_version": 3
+      },
+      {
+        "sequence": 13,
+        "at": "2026-12-08T18:06:07+00:00",
+        "event": "plan_proposed",
+        "actor": "system",
+        "kitchen_id": "NORTH",
+        "recipe_id": "SPINACH_RICE",
+        "version": 3,
+        "status": "BLOCKED"
+      },
+      {
+        "sequence": 14,
+        "at": "2026-12-08T18:06:07+00:00",
+        "event": "plan_proposed",
+        "actor": "Synthetic manager choice",
+        "kitchen_id": "NORTH",
+        "recipe_id": "PEA_RICE",
+        "version": 4,
+        "status": "READY_FOR_REVIEW"
+      },
+      {
+        "sequence": 15,
+        "at": "2026-12-08T18:06:07+00:00",
+        "event": "plan_approved",
+        "actor": "Synthetic manager review",
+        "kitchen_id": "NORTH",
+        "plan_version": 4
+      }
+    ],
+    "scopes": [
+      {
+        "notice_id": "FDA-LIDL-SPINACH-2022",
+        "product_name": "Frozen Chopped Spinach",
+        "brand": "Lidl",
+        "upcs": [],
+        "lots": [
+          "R17742",
+          "R17963"
+        ],
+        "lot_range": null,
+        "best_by_dates": [
+          "2023-09-10"
+        ],
+        "date_range": null,
+        "all_lots": false,
+        "scope_complete": true,
+        "package_sizes": [
+          "12 oz"
+        ],
+        "evidence": [
+          {
+            "field": "product_name",
+            "quote": "Frozen Chopped Spinach"
+          },
+          {
+            "field": "brand",
+            "quote": "Lidl"
+          },
+          {
+            "field": "lots",
+            "quote": "lot # R17742 or R17963"
+          },
+          {
+            "field": "best_by_dates",
+            "quote": "best by date of 09/10/23."
+          },
+          {
+            "field": "package_sizes",
+            "quote": "12-ounce"
+          },
+          {
+            "field": "scope_complete",
+            "quote": "specific lots"
+          }
+        ],
+        "notes": [
+          "Single product notice: Lidl frozen chopped spinach in 12-ounce bags. The two lot codes and common best-by date are conjunctive criteria. No UPC is published in the announcement text; none has been invented.",
+          "Manually curated historical reference. Full linked announcement was inspected; source text here consists of selected exact phrases only. Scope completeness is a reference-curation annotation, not a model assertion or food-safety clearance.",
+          "The fixture receiving records assume the stated package formats and product identity have been inspected. Jurisdiction and distribution locations are context, not exclusion rules."
+        ],
+        "reviewed": true
+      }
+    ],
+    "notices": [
+      {
+        "id": "FDA-LIDL-SPINACH-2022",
+        "title": "Lidl chopped spinach historical recall (2022)",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/frozen-food-development-recalls-lidl-branded-chopped-spinach-because-possible-health-risk",
+        "published_date": "2022-01-19",
+        "text": "specific lots\nLidl branded 12-ounce packages of Frozen Chopped Spinach\nlot # R17742 or R17963\nbest by date of 09/10/23.",
+        "split": "development",
+        "historical": true,
+        "snapshot_is_excerpt": true,
+        "snapshot_is_joined_excerpts": true,
+        "retrieved_date": "2026-12-03",
+        "snapshot_scope": "Selected exact identifier phrases from the linked FDA-hosted company announcement; not the complete notice or a current recall alert."
+      }
+    ],
+    "scope_errors": {
+      "FDA-LIDL-SPINACH-2022": []
+    },
+    "scope_review_required": false,
+    "source_versions": {
+      "FDA-LIDL-SPINACH-2022": "7024f4a5fbac7773"
+    },
+    "assessment_fingerprint": "784dd3f9b0cf7c36cbd533203e7e31f12eb263b4b914df5ec726a1d999ffa605"
+  }
+}
