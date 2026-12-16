@@ -1,0 +1,292 @@
+[
+  {
+    "notice_id": "FDA-LIDL-SPINACH-2022",
+    "product_name": "Frozen Chopped Spinach",
+    "brand": "Lidl",
+    "upcs": [],
+    "lots": [
+      "R17742",
+      "R17963"
+    ],
+    "lot_range": null,
+    "best_by_dates": [
+      "2023-09-10"
+    ],
+    "date_range": null,
+    "all_lots": false,
+    "scope_complete": true,
+    "package_sizes": [
+      "12 oz"
+    ],
+    "evidence": [
+      {
+        "field": "product_name",
+        "quote": "Frozen Chopped Spinach"
+      },
+      {
+        "field": "brand",
+        "quote": "Lidl"
+      },
+      {
+        "field": "lots",
+        "quote": "lot # R17742 or R17963"
+      },
+      {
+        "field": "best_by_dates",
+        "quote": "best by date of 09/10/23."
+      },
+      {
+        "field": "package_sizes",
+        "quote": "12-ounce"
+      },
+      {
+        "field": "scope_complete",
+        "quote": "specific lots"
+      }
+    ],
+    "notes": [
+      "Single product notice: Lidl frozen chopped spinach in 12-ounce bags. The two lot codes and common best-by date are conjunctive criteria. No UPC is published in the announcement text; none has been invented.",
+      "Manually curated historical reference. Full linked announcement was inspected; source text here consists of selected exact phrases only. Scope completeness is a reference-curation annotation, not a model assertion or food-safety clearance.",
+      "The fixture receiving records assume the stated package formats and product identity have been inspected. Jurisdiction and distribution locations are context, not exclusion rules."
+    ]
+  },
+  {
+    "notice_id": "FDA-HEARTY-RICE-2024",
+    "product_name": "Tomato Basil with Rice",
+    "brand": "Hearty Acquisitions Inc.",
+    "upcs": [
+      "635508547872"
+    ],
+    "lots": [
+      "03222024"
+    ],
+    "lot_range": null,
+    "best_by_dates": [
+      "2024-03-22"
+    ],
+    "date_range": null,
+    "all_lots": false,
+    "scope_complete": true,
+    "package_sizes": [
+      "16 oz"
+    ],
+    "evidence": [
+      {
+        "field": "product_name",
+        "quote": "Tomato Basil with Rice"
+      },
+      {
+        "field": "brand",
+        "quote": "Hearty Acquisitions Inc."
+      },
+      {
+        "field": "upcs",
+        "quote": "UPC 635508547872."
+      },
+      {
+        "field": "lots",
+        "quote": "lot #03222024"
+      },
+      {
+        "field": "best_by_dates",
+        "quote": "expiration date of 03/22/2024"
+      },
+      {
+        "field": "package_sizes",
+        "quote": "16-ounce"
+      }
+    ],
+    "notes": [
+      "Single product and single affected lot in 16-ounce containers. Leading zero in lot 03222024 is significant. The announcement describes a mislabeled product; the receiving-record identity is the printed Tomato Basil with Rice label.",
+      "Manually curated historical reference. Full linked announcement was inspected; source text here consists of selected exact phrases only. Scope completeness is a reference-curation annotation, not a model assertion or food-safety clearance.",
+      "The fixture receiving records assume the stated package formats and product identity have been inspected. Jurisdiction and distribution locations are context, not exclusion rules."
+    ]
+  },
+  {
+    "notice_id": "FDA-LIDL-VEGETABLES-2024",
+    "product_name": "Buttered Vegetables",
+    "brand": "Taste of Deutschland",
+    "upcs": [
+      "4056489122876"
+    ],
+    "lots": [],
+    "lot_range": null,
+    "best_by_dates": [],
+    "date_range": null,
+    "all_lots": true,
+    "scope_complete": true,
+    "package_sizes": [
+      "10.5 oz"
+    ],
+    "evidence": [
+      {
+        "field": "product_name",
+        "quote": "Buttered Vegetables"
+      },
+      {
+        "field": "brand",
+        "quote": "Taste of Deutschland"
+      },
+      {
+        "field": "upcs",
+        "quote": "UPC 4 056489 122876"
+      },
+      {
+        "field": "all_lots",
+        "quote": "all lots"
+      },
+      {
+        "field": "package_sizes",
+        "quote": "10.5 oz box"
+      }
+    ],
+    "notes": [
+      "The notice explicitly recalls all lots of this one 10.5-ounce product. Lot and best-by values are therefore not mandatory matching fields. The distribution dates mentioned elsewhere on the source are not best-by dates and have not been turned into an expiry filter.",
+      "Manually curated historical reference. Full linked announcement was inspected; source text here consists of selected exact phrases only. Scope completeness is a reference-curation annotation, not a model assertion or food-safety clearance.",
+      "The fixture receiving records assume the stated package formats and product identity have been inspected. Jurisdiction and distribution locations are context, not exclusion rules."
+    ]
+  },
+  {
+    "notice_id": "FDA-ASLI-CINNAMON-2024",
+    "product_name": "Asli Cinnamon Powder",
+    "brand": "Asli Fine Foods",
+    "upcs": [
+      "703440150723"
+    ],
+    "lots": [
+      "DDDLUS"
+    ],
+    "lot_range": null,
+    "best_by_dates": [],
+    "date_range": null,
+    "all_lots": false,
+    "scope_complete": true,
+    "package_sizes": [
+      "7 oz"
+    ],
+    "evidence": [
+      {
+        "field": "product_name",
+        "quote": "Asli Cinnamon Powder"
+      },
+      {
+        "field": "brand",
+        "quote": "Asli Fine Foods"
+      },
+      {
+        "field": "upcs",
+        "quote": "UPC# 703440150723"
+      },
+      {
+        "field": "lots",
+        "quote": "LOT# DDDLUS"
+      },
+      {
+        "field": "package_sizes",
+        "quote": "7oz"
+      }
+    ],
+    "notes": [
+      "Single product, 7-ounce bag, with one published lot code. No expiry criterion appears in the announcement; a missing expiry does not make a matched lot uncertain. Company announcement date is 2024-08-29; published_date is the FDA publication date, 2024-08-30.",
+      "Manually curated historical reference. Full linked announcement was inspected; source text here consists of selected exact phrases only. Scope completeness is a reference-curation annotation, not a model assertion or food-safety clearance.",
+      "The fixture receiving records assume the stated package formats and product identity have been inspected. Jurisdiction and distribution locations are context, not exclusion rules."
+    ]
+  },
+  {
+    "notice_id": "FDA-SUNSPROUT-2022",
+    "product_name": "Alfalfa Sprouts",
+    "brand": "Sun Sprouts",
+    "upcs": [],
+    "lots": [
+      "4211",
+      "5211",
+      "3212",
+      "4212"
+    ],
+    "lot_range": null,
+    "best_by_dates": [],
+    "date_range": {
+      "start": "2022-12-10",
+      "end": "2023-01-07"
+    },
+    "all_lots": false,
+    "scope_complete": true,
+    "package_sizes": [
+      "4 oz",
+      "2.5 lb"
+    ],
+    "evidence": [
+      {
+        "field": "product_name",
+        "quote": "Alfalfa Sprouts"
+      },
+      {
+        "field": "brand",
+        "quote": "Sun Sprouts"
+      },
+      {
+        "field": "lots",
+        "quote": "four lots (#4211, 5211, 3212, and 4212)"
+      },
+      {
+        "field": "date_range",
+        "quote": "best by dates between 12/10/22 and 1/7/23"
+      },
+      {
+        "field": "package_sizes",
+        "quote": "4-ounce clamshells and 2.5lb packages"
+      }
+    ],
+    "notes": [
+      "Use the expanded December 29 notice, not the superseded December 28 two-lot notice. Only the four enumerated lots are included; do not interpolate them into a lot range. Best-by date interval is inclusive. The complete source explicitly states other SunSprout lots/products are not impacted by this notice. No UPC is published in the announcement text.",
+      "Manually curated historical reference. Full linked announcement was inspected; source text here consists of selected exact phrases only. Scope completeness is a reference-curation annotation, not a model assertion or food-safety clearance.",
+      "The fixture receiving records assume the stated package formats and product identity have been inspected. Jurisdiction and distribution locations are context, not exclusion rules."
+    ]
+  },
+  {
+    "notice_id": "FDA-MIGHTY-TAHINI-2023",
+    "product_name": "Mighty Sesame 10.9 Oz Organic Tahini (Squeezable)",
+    "brand": "Mighty Sesame Co.",
+    "upcs": [
+      "858313006208"
+    ],
+    "lots": [],
+    "lot_range": null,
+    "best_by_dates": [
+      "2023-09-25"
+    ],
+    "date_range": null,
+    "all_lots": false,
+    "scope_complete": true,
+    "package_sizes": [
+      "10.9 oz"
+    ],
+    "evidence": [
+      {
+        "field": "product_name",
+        "quote": "Mighty Sesame 10.9 Oz Organic Tahini (Squeezable)"
+      },
+      {
+        "field": "brand",
+        "quote": "Mighty Sesame Co."
+      },
+      {
+        "field": "upcs",
+        "quote": "858313006208"
+      },
+      {
+        "field": "best_by_dates",
+        "quote": "9/25/23"
+      },
+      {
+        "field": "package_sizes",
+        "quote": "10.9 Oz"
+      }
+    ],
+    "notes": [
+      "One UPC and one expiry date. The announcement calls this one lot, but its identifying table gives UPC plus expiration only. Do not invent a separate lot code or demand one for an otherwise complete UPC/expiry match.",
+      "Manually curated historical reference. Full linked announcement was inspected; source text here consists of selected exact phrases only. Scope completeness is a reference-curation annotation, not a model assertion or food-safety clearance.",
+      "The fixture receiving records assume the stated package formats and product identity have been inspected. Jurisdiction and distribution locations are context, not exclusion rules."
+    ]
+  }
+]

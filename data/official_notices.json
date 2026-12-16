@@ -1,0 +1,80 @@
+[
+  {
+    "id": "FDA-LIDL-SPINACH-2022",
+    "title": "Lidl chopped spinach historical recall (2022)",
+    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/frozen-food-development-recalls-lidl-branded-chopped-spinach-because-possible-health-risk",
+    "published_date": "2022-01-19",
+    "text": "specific lots\nLidl branded 12-ounce packages of Frozen Chopped Spinach\nlot # R17742 or R17963\nbest by date of 09/10/23.",
+    "split": "development",
+    "historical": true,
+    "snapshot_is_excerpt": true,
+    "snapshot_is_joined_excerpts": true,
+    "retrieved_date": "2026-12-03",
+    "snapshot_scope": "Selected exact identifier phrases from the linked FDA-hosted company announcement; not the complete notice or a current recall alert."
+  },
+  {
+    "id": "FDA-HEARTY-RICE-2024",
+    "title": "Hearty tomato-basil rice historical recall (2024)",
+    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hearty-acquisitions-llc-issues-allergy-alert-undeclared-soy-tomato-basil-rice-exp-3222024",
+    "published_date": "2024-02-01",
+    "text": "Hearty Acquisitions Inc.\nTomato Basil with Rice\n16-ounce\nlot #03222024\nexpiration date of 03/22/2024, and UPC 635508547872.",
+    "split": "development",
+    "historical": true,
+    "snapshot_is_excerpt": true,
+    "snapshot_is_joined_excerpts": true,
+    "retrieved_date": "2026-12-03",
+    "snapshot_scope": "Selected exact identifier phrases from the linked FDA-hosted company announcement; not the complete notice or a current recall alert."
+  },
+  {
+    "id": "FDA-LIDL-VEGETABLES-2024",
+    "title": "Taste of Deutschland buttered vegetables historical recall (2024)",
+    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/lidl-recalls-taste-deutschland-buttered-vegetables-due-undeclared-milk-allergens",
+    "published_date": "2024-12-20",
+    "text": "recalling all lots of their Taste of Deutschland Buttered Vegetables 10.5 oz box UPC 4 056489 122876",
+    "split": "development",
+    "historical": true,
+    "snapshot_is_excerpt": true,
+    "snapshot_is_joined_excerpts": true,
+    "retrieved_date": "2026-12-03",
+    "snapshot_scope": "Selected exact identifier phrases from the linked FDA-hosted company announcement; not the complete notice or a current recall alert."
+  },
+  {
+    "id": "FDA-ASLI-CINNAMON-2024",
+    "title": "Asli cinnamon historical recall (2024)",
+    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/asli-fine-foods-recalls-asli-cinnamon-powder-7-oz-because-possible-health-risk",
+    "published_date": "2024-08-30",
+    "text": "Asli Fine Foods\nProduct description: plastic bag 7oz Asli Cinnamon Powder LOT# DDDLUS UPC# 703440150723",
+    "split": "evaluation",
+    "historical": true,
+    "snapshot_is_excerpt": true,
+    "snapshot_is_joined_excerpts": true,
+    "retrieved_date": "2026-12-03",
+    "snapshot_scope": "Selected exact identifier phrases from the linked FDA-hosted company announcement; not the complete notice or a current recall alert."
+  },
+  {
+    "id": "FDA-SUNSPROUT-2022",
+    "title": "Sun Sprouts expanded historical recall (2022)",
+    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunsprout-enterprises-voluntarily-expands-recall-four-lots-alfalfa-sprouts-due-potential",
+    "published_date": "2022-12-29",
+    "text": "Sun Sprouts\nAlfalfa Sprouts\nfour lots (#4211, 5211, 3212, and 4212)\n4-ounce clamshells and 2.5lb packages\nbest by dates between 12/10/22 and 1/7/23",
+    "split": "evaluation",
+    "historical": true,
+    "snapshot_is_excerpt": true,
+    "snapshot_is_joined_excerpts": true,
+    "retrieved_date": "2026-12-03",
+    "snapshot_scope": "Selected exact identifier phrases from the linked FDA-hosted company announcement; not the complete notice or a current recall alert."
+  },
+  {
+    "id": "FDA-MIGHTY-TAHINI-2023",
+    "title": "Mighty Sesame tahini historical recall (2023)",
+    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rushdi-foods-issues-voluntary-recall-one-lot-their-mighty-sesame-organic-tahini-109-oz-squeeze-0",
+    "published_date": "2023-05-03",
+    "text": "Mighty Sesame Co.\nUPC Code\n858313006208\nMighty Sesame 10.9 Oz Organic Tahini (Squeezable)\nExpiration Date\n9/25/23",
+    "split": "evaluation",
+    "historical": true,
+    "snapshot_is_excerpt": true,
+    "snapshot_is_joined_excerpts": true,
+    "retrieved_date": "2026-12-03",
+    "snapshot_scope": "Selected exact identifier phrases from the linked FDA-hosted company announcement; not the complete notice or a current recall alert."
+  }
+]

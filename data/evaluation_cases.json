@@ -1,0 +1,722 @@
+[
+  {
+    "id": "FDA-LIDL-SPINACH-2022-01",
+    "notice_id": "FDA-LIDL-SPINACH-2022",
+    "split": "development",
+    "delivery": {
+      "id": "FDA-LIDL-SPINACH-2022-01",
+      "kitchen_id": "K1",
+      "ingredient_id": "spinach",
+      "product_name": "Frozen Chopped Spinach",
+      "brand": "Lidl",
+      "upc": null,
+      "lot": "R17742",
+      "best_by": "2023-09-10",
+      "package_size": "12 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "MATCH",
+    "expected_missing_fields": [],
+    "rationale": "Exact observed brand, product, specified pack, enumerated lot and common best-by date.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-LIDL-SPINACH-2022-02",
+    "notice_id": "FDA-LIDL-SPINACH-2022",
+    "split": "development",
+    "delivery": {
+      "id": "FDA-LIDL-SPINACH-2022-02",
+      "kitchen_id": "K1",
+      "ingredient_id": "spinach",
+      "product_name": "Frozen Chopped Spinach",
+      "brand": "Lidl",
+      "upc": null,
+      "lot": null,
+      "best_by": "2023-09-10",
+      "package_size": "12 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "POSSIBLE",
+    "expected_missing_fields": [
+      "lot"
+    ],
+    "rationale": "A missing batch number cannot establish a non-match.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-LIDL-SPINACH-2022-03",
+    "notice_id": "FDA-LIDL-SPINACH-2022",
+    "split": "development",
+    "delivery": {
+      "id": "FDA-LIDL-SPINACH-2022-03",
+      "kitchen_id": "K1",
+      "ingredient_id": "spinach",
+      "product_name": "Frozen Chopped Spinach",
+      "brand": "Lidl",
+      "upc": null,
+      "lot": "R17743",
+      "best_by": "2023-09-10",
+      "package_size": "12 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "NO_MATCH",
+    "expected_missing_fields": [],
+    "rationale": "Synthetic batch outside the exhaustive two-lot list; this is only a non-match to this historical notice.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-LIDL-SPINACH-2022-04",
+    "notice_id": "FDA-LIDL-SPINACH-2022",
+    "split": "development",
+    "delivery": {
+      "id": "FDA-LIDL-SPINACH-2022-04",
+      "kitchen_id": "K1",
+      "ingredient_id": "spinach",
+      "product_name": "Spinach, frozen chopped",
+      "brand": "Lidl",
+      "upc": null,
+      "lot": "R17963",
+      "best_by": "2023-09-10",
+      "package_size": "12 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "POSSIBLE",
+    "expected_missing_fields": [
+      "product_name"
+    ],
+    "rationale": "Word-order similarity without a published UPC is candidate evidence, not a verified product identity.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-LIDL-SPINACH-2022-05",
+    "notice_id": "FDA-LIDL-SPINACH-2022",
+    "split": "development",
+    "delivery": {
+      "id": "FDA-LIDL-SPINACH-2022-05",
+      "kitchen_id": "K1",
+      "ingredient_id": "spinach",
+      "product_name": "Frozen Chopped Spinach",
+      "brand": "Synthetic Valley",
+      "upc": null,
+      "lot": null,
+      "best_by": "2023-09-10",
+      "package_size": "12 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "NO_MATCH",
+    "expected_missing_fields": [],
+    "rationale": "Different explicitly recorded brand conflicts with this complete single-brand scope. This is not a general safety clearance.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-HEARTY-RICE-2024-01",
+    "notice_id": "FDA-HEARTY-RICE-2024",
+    "split": "development",
+    "delivery": {
+      "id": "FDA-HEARTY-RICE-2024-01",
+      "kitchen_id": "K2",
+      "ingredient_id": "rice_prepared",
+      "product_name": "Tomato Basil with Rice",
+      "brand": "Hearty Acquisitions Inc.",
+      "upc": "635508547872",
+      "lot": "03222024",
+      "best_by": "2024-03-22",
+      "package_size": "16 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "MATCH",
+    "expected_missing_fields": [],
+    "rationale": "Exact UPC, zero-prefixed lot and expiry.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-HEARTY-RICE-2024-02",
+    "notice_id": "FDA-HEARTY-RICE-2024",
+    "split": "development",
+    "delivery": {
+      "id": "FDA-HEARTY-RICE-2024-02",
+      "kitchen_id": "K2",
+      "ingredient_id": "rice_prepared",
+      "product_name": "Tomato Basil with Rice",
+      "brand": "Hearty Acquisitions Inc.",
+      "upc": "635508547872",
+      "lot": null,
+      "best_by": "2024-03-22",
+      "package_size": "16 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "POSSIBLE",
+    "expected_missing_fields": [
+      "lot"
+    ],
+    "rationale": "The UPC identifies the product, but the required lot is absent.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-HEARTY-RICE-2024-03",
+    "notice_id": "FDA-HEARTY-RICE-2024",
+    "split": "development",
+    "delivery": {
+      "id": "FDA-HEARTY-RICE-2024-03",
+      "kitchen_id": "K2",
+      "ingredient_id": "rice_prepared",
+      "product_name": "Tomato Basil with Rice",
+      "brand": "Hearty Acquisitions Inc.",
+      "upc": "635508547889",
+      "lot": "03222024",
+      "best_by": "2024-03-22",
+      "package_size": "16 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "NO_MATCH",
+    "expected_missing_fields": [],
+    "rationale": "Synthetic lookalike UPC differs from the specified UPC; exact identifiers are not fuzzy-matched.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-HEARTY-RICE-2024-04",
+    "notice_id": "FDA-HEARTY-RICE-2024",
+    "split": "development",
+    "delivery": {
+      "id": "FDA-HEARTY-RICE-2024-04",
+      "kitchen_id": "K2",
+      "ingredient_id": "rice_prepared",
+      "product_name": "Tomato-basil rice, chilled 16 oz",
+      "brand": "Hearty Acquisitions Inc.",
+      "upc": "635508547872",
+      "lot": "03222024",
+      "best_by": "2024-03-22",
+      "package_size": "16 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "MATCH",
+    "expected_missing_fields": [],
+    "rationale": "Exact UPC establishes identity despite synthetic receiving-description variation; required lot and expiry agree.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-HEARTY-RICE-2024-05",
+    "notice_id": "FDA-HEARTY-RICE-2024",
+    "split": "development",
+    "delivery": {
+      "id": "FDA-HEARTY-RICE-2024-05",
+      "kitchen_id": "K2",
+      "ingredient_id": "rice_prepared",
+      "product_name": "Tomato Basil with Rice",
+      "brand": "Unrelated Synthetic Brand",
+      "upc": "635508547872",
+      "lot": "03222024",
+      "best_by": "2024-03-22",
+      "package_size": "16 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "UNABLE",
+    "expected_missing_fields": [
+      "brand",
+      "upc"
+    ],
+    "rationale": "Conflicting record: the affected UPC and an explicitly different brand require record inspection.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-LIDL-VEGETABLES-2024-01",
+    "notice_id": "FDA-LIDL-VEGETABLES-2024",
+    "split": "development",
+    "delivery": {
+      "id": "FDA-LIDL-VEGETABLES-2024-01",
+      "kitchen_id": "K3",
+      "ingredient_id": "buttered_vegetables",
+      "product_name": "Buttered Vegetables",
+      "brand": "Taste of Deutschland",
+      "upc": "4056489122876",
+      "lot": null,
+      "best_by": null,
+      "package_size": "10.5 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "MATCH",
+    "expected_missing_fields": [],
+    "rationale": "All lots of the specified UPC/pack are recalled; no lot or expiry requirement is invented.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-LIDL-VEGETABLES-2024-02",
+    "notice_id": "FDA-LIDL-VEGETABLES-2024",
+    "split": "development",
+    "delivery": {
+      "id": "FDA-LIDL-VEGETABLES-2024-02",
+      "kitchen_id": "K3",
+      "ingredient_id": "buttered_vegetables",
+      "product_name": "Buttered Vegetables",
+      "brand": "Taste of Deutschland",
+      "upc": null,
+      "lot": null,
+      "best_by": null,
+      "package_size": "10.5 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "POSSIBLE",
+    "expected_missing_fields": [
+      "upc"
+    ],
+    "rationale": "This validation protocol requires a published UPC to be observed before establishing product identity; exact name/brand/size alone remains possible pending inspection.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-LIDL-VEGETABLES-2024-03",
+    "notice_id": "FDA-LIDL-VEGETABLES-2024",
+    "split": "development",
+    "delivery": {
+      "id": "FDA-LIDL-VEGETABLES-2024-03",
+      "kitchen_id": "K3",
+      "ingredient_id": "buttered_vegetables",
+      "product_name": "Vegetables with butter",
+      "brand": "Taste of Deutschland",
+      "upc": null,
+      "lot": null,
+      "best_by": null,
+      "package_size": "10.5 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "POSSIBLE",
+    "expected_missing_fields": [
+      "upc"
+    ],
+    "rationale": "Similar wording and absent published UPC require inspection of the UPC to establish product identity.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-LIDL-VEGETABLES-2024-04",
+    "notice_id": "FDA-LIDL-VEGETABLES-2024",
+    "split": "development",
+    "delivery": {
+      "id": "FDA-LIDL-VEGETABLES-2024-04",
+      "kitchen_id": "K3",
+      "ingredient_id": "buttered_vegetables",
+      "product_name": "Plain Carrots",
+      "brand": "Synthetic Harvest",
+      "upc": "4056489122883",
+      "lot": null,
+      "best_by": null,
+      "package_size": "10.5 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "NO_MATCH",
+    "expected_missing_fields": [],
+    "rationale": "Clearly unrelated synthetic UPC, brand and product under a complete one-product scope.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-LIDL-VEGETABLES-2024-05",
+    "notice_id": "FDA-LIDL-VEGETABLES-2024",
+    "split": "development",
+    "delivery": {
+      "id": "FDA-LIDL-VEGETABLES-2024-05",
+      "kitchen_id": "K3",
+      "ingredient_id": "buttered_vegetables",
+      "product_name": "Buttered Vegetables",
+      "brand": "Unrelated Synthetic Brand",
+      "upc": "4056489122876",
+      "lot": null,
+      "best_by": null,
+      "package_size": "10.5 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "UNABLE",
+    "expected_missing_fields": [
+      "brand",
+      "upc"
+    ],
+    "rationale": "Conflicting UPC and brand are not silently resolved by similarity.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-ASLI-CINNAMON-2024-01",
+    "notice_id": "FDA-ASLI-CINNAMON-2024",
+    "split": "evaluation",
+    "delivery": {
+      "id": "FDA-ASLI-CINNAMON-2024-01",
+      "kitchen_id": "K1",
+      "ingredient_id": "cinnamon",
+      "product_name": "Asli Cinnamon Powder",
+      "brand": "Asli Fine Foods",
+      "upc": "703440150723",
+      "lot": "DDDLUS",
+      "best_by": null,
+      "package_size": "7 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "MATCH",
+    "expected_missing_fields": [],
+    "rationale": "Exact product UPC and batch; notice has no expiry criterion.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-ASLI-CINNAMON-2024-02",
+    "notice_id": "FDA-ASLI-CINNAMON-2024",
+    "split": "evaluation",
+    "delivery": {
+      "id": "FDA-ASLI-CINNAMON-2024-02",
+      "kitchen_id": "K1",
+      "ingredient_id": "cinnamon",
+      "product_name": "Asli Cinnamon Powder",
+      "brand": "Asli Fine Foods",
+      "upc": "703440150723",
+      "lot": null,
+      "best_by": null,
+      "package_size": "7 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "POSSIBLE",
+    "expected_missing_fields": [
+      "lot"
+    ],
+    "rationale": "The listed lot must be checked on the physical package or receiving evidence.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-ASLI-CINNAMON-2024-03",
+    "notice_id": "FDA-ASLI-CINNAMON-2024",
+    "split": "evaluation",
+    "delivery": {
+      "id": "FDA-ASLI-CINNAMON-2024-03",
+      "kitchen_id": "K1",
+      "ingredient_id": "cinnamon",
+      "product_name": "Asli Cinnamon Powder",
+      "brand": "Asli Fine Foods",
+      "upc": "703440150723",
+      "lot": "DDDLOS",
+      "best_by": null,
+      "package_size": "7 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "NO_MATCH",
+    "expected_missing_fields": [],
+    "rationale": "A synthetic lookalike lot is outside the enumerated one-lot scope; letters are not corrected automatically.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-ASLI-CINNAMON-2024-04",
+    "notice_id": "FDA-ASLI-CINNAMON-2024",
+    "split": "evaluation",
+    "delivery": {
+      "id": "FDA-ASLI-CINNAMON-2024-04",
+      "kitchen_id": "K1",
+      "ingredient_id": "cinnamon",
+      "product_name": "Ground cinnamon 7 oz",
+      "brand": "Asli Fine Foods",
+      "upc": "703440150723",
+      "lot": "DDDLUS",
+      "best_by": null,
+      "package_size": "7 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "MATCH",
+    "expected_missing_fields": [],
+    "rationale": "A different receiving description does not defeat the exact matching UPC and lot.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-ASLI-CINNAMON-2024-05",
+    "notice_id": "FDA-ASLI-CINNAMON-2024",
+    "split": "evaluation",
+    "delivery": {
+      "id": "FDA-ASLI-CINNAMON-2024-05",
+      "kitchen_id": "K1",
+      "ingredient_id": "cinnamon",
+      "product_name": "",
+      "brand": "",
+      "upc": null,
+      "lot": null,
+      "best_by": null,
+      "package_size": "7 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "UNABLE",
+    "expected_missing_fields": [
+      "lot",
+      "upc"
+    ],
+    "rationale": "No usable product identity or batch information supplied.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-SUNSPROUT-2022-01",
+    "notice_id": "FDA-SUNSPROUT-2022",
+    "split": "evaluation",
+    "delivery": {
+      "id": "FDA-SUNSPROUT-2022-01",
+      "kitchen_id": "K2",
+      "ingredient_id": "alfalfa_sprouts",
+      "product_name": "Alfalfa Sprouts",
+      "brand": "Sun Sprouts",
+      "upc": null,
+      "lot": "4211",
+      "best_by": "2022-12-10",
+      "package_size": "4 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "MATCH",
+    "expected_missing_fields": [],
+    "rationale": "Inclusive lower boundary of the documented best-by interval.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-SUNSPROUT-2022-02",
+    "notice_id": "FDA-SUNSPROUT-2022",
+    "split": "evaluation",
+    "delivery": {
+      "id": "FDA-SUNSPROUT-2022-02",
+      "kitchen_id": "K2",
+      "ingredient_id": "alfalfa_sprouts",
+      "product_name": "Alfalfa Sprouts",
+      "brand": "Sun Sprouts",
+      "upc": null,
+      "lot": "4212",
+      "best_by": "2023-01-07",
+      "package_size": "2.5 lb",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "MATCH",
+    "expected_missing_fields": [],
+    "rationale": "Inclusive upper boundary, one of four stated lots and an included package size.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-SUNSPROUT-2022-03",
+    "notice_id": "FDA-SUNSPROUT-2022",
+    "split": "evaluation",
+    "delivery": {
+      "id": "FDA-SUNSPROUT-2022-03",
+      "kitchen_id": "K2",
+      "ingredient_id": "alfalfa_sprouts",
+      "product_name": "Alfalfa Sprouts",
+      "brand": "Sun Sprouts",
+      "upc": null,
+      "lot": "4212",
+      "best_by": "2023-01-08",
+      "package_size": "4 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "NO_MATCH",
+    "expected_missing_fields": [],
+    "rationale": "Date is outside the supplied inclusive interval. The synthetic record is evaluated only against the stated conjunction, not as proof of safety.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-SUNSPROUT-2022-04",
+    "notice_id": "FDA-SUNSPROUT-2022",
+    "split": "evaluation",
+    "delivery": {
+      "id": "FDA-SUNSPROUT-2022-04",
+      "kitchen_id": "K2",
+      "ingredient_id": "alfalfa_sprouts",
+      "product_name": "Alfalfa Sprouts",
+      "brand": "Sun Sprouts",
+      "upc": null,
+      "lot": "4211",
+      "best_by": null,
+      "package_size": "4 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "POSSIBLE",
+    "expected_missing_fields": [
+      "best_by"
+    ],
+    "rationale": "A known listed lot with no best-by evidence remains unresolved.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-SUNSPROUT-2022-05",
+    "notice_id": "FDA-SUNSPROUT-2022",
+    "split": "evaluation",
+    "delivery": {
+      "id": "FDA-SUNSPROUT-2022-05",
+      "kitchen_id": "K2",
+      "ingredient_id": "alfalfa_sprouts",
+      "product_name": "Alfalfa Sprouts",
+      "brand": "Sun Sprouts",
+      "upc": null,
+      "lot": null,
+      "best_by": "2022-12-10",
+      "package_size": "4 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "POSSIBLE",
+    "expected_missing_fields": [
+      "lot"
+    ],
+    "rationale": "A date inside the range cannot substitute for the missing lot number.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-MIGHTY-TAHINI-2023-01",
+    "notice_id": "FDA-MIGHTY-TAHINI-2023",
+    "split": "evaluation",
+    "delivery": {
+      "id": "FDA-MIGHTY-TAHINI-2023-01",
+      "kitchen_id": "K3",
+      "ingredient_id": "tahini",
+      "product_name": "Mighty Sesame 10.9 Oz Organic Tahini (Squeezable)",
+      "brand": "Mighty Sesame Co.",
+      "upc": "858313006208",
+      "lot": null,
+      "best_by": "2023-09-25",
+      "package_size": "10.9 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "MATCH",
+    "expected_missing_fields": [],
+    "rationale": "Exact UPC and printed expiration; no independent lot identifier is published.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-MIGHTY-TAHINI-2023-02",
+    "notice_id": "FDA-MIGHTY-TAHINI-2023",
+    "split": "evaluation",
+    "delivery": {
+      "id": "FDA-MIGHTY-TAHINI-2023-02",
+      "kitchen_id": "K3",
+      "ingredient_id": "tahini",
+      "product_name": "Mighty Sesame 10.9 Oz Organic Tahini (Squeezable)",
+      "brand": "Mighty Sesame Co.",
+      "upc": "858313006208",
+      "lot": null,
+      "best_by": null,
+      "package_size": "10.9 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "POSSIBLE",
+    "expected_missing_fields": [
+      "best_by"
+    ],
+    "rationale": "Required expiration date is absent.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-MIGHTY-TAHINI-2023-03",
+    "notice_id": "FDA-MIGHTY-TAHINI-2023",
+    "split": "evaluation",
+    "delivery": {
+      "id": "FDA-MIGHTY-TAHINI-2023-03",
+      "kitchen_id": "K3",
+      "ingredient_id": "tahini",
+      "product_name": "Mighty Sesame 10.9 Oz Organic Tahini (Squeezable)",
+      "brand": "Mighty Sesame Co.",
+      "upc": "858313006208",
+      "lot": null,
+      "best_by": "2023-09-26",
+      "package_size": "10.9 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "NO_MATCH",
+    "expected_missing_fields": [],
+    "rationale": "A different printed expiration is outside this one-date historical scope.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-MIGHTY-TAHINI-2023-04",
+    "notice_id": "FDA-MIGHTY-TAHINI-2023",
+    "split": "evaluation",
+    "delivery": {
+      "id": "FDA-MIGHTY-TAHINI-2023-04",
+      "kitchen_id": "K3",
+      "ingredient_id": "tahini",
+      "product_name": "Organic sesame paste, squeeze bottle",
+      "brand": "Mighty Sesame Co.",
+      "upc": "858313006208",
+      "lot": null,
+      "best_by": "2023-09-25",
+      "package_size": "10.9 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "MATCH",
+    "expected_missing_fields": [],
+    "rationale": "Exact UPC and expiration take precedence over benign receiving-description variation.",
+    "synthetic": true
+  },
+  {
+    "id": "FDA-MIGHTY-TAHINI-2023-05",
+    "notice_id": "FDA-MIGHTY-TAHINI-2023",
+    "split": "evaluation",
+    "delivery": {
+      "id": "FDA-MIGHTY-TAHINI-2023-05",
+      "kitchen_id": "K3",
+      "ingredient_id": "tahini",
+      "product_name": "",
+      "brand": "",
+      "upc": null,
+      "lot": null,
+      "best_by": null,
+      "package_size": "10.9 oz",
+      "quantity": 10,
+      "unit": "kg",
+      "version": 1
+    },
+    "expected_status": "UNABLE",
+    "expected_missing_fields": [
+      "best_by",
+      "upc"
+    ],
+    "rationale": "No identity or required date evidence is available.",
+    "synthetic": true
+  }
+]
