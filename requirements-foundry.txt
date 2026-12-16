@@ -1,0 +1,8 @@
+# Optional live-model support. Direct dependencies verified by import on 2026-12-03.
+# Install in the MealShield virtual environment, not the old AdGuard environment.
+agent-framework-foundry==1.16.2
+agent-framework-core==1.26.0
+agent-framework-openai==1.18.2
+azure-ai-projects==2.11.0
+azure-identity==1.27.1
+python-dotenv==1.2.4
